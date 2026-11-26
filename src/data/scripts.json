@@ -381,5 +381,46 @@
         "text": "Source, the CIA's own website. Gross, or genius? Follow for a new declassified file every day."
       }
     ]
+  },
+  "ep4-disarm-p2": {
+    "voice": "spy",
+    "lines": [
+      {
+        "id": "s1",
+        "text": "If you cut red, you lost the opera. If you cut blue, you lost too. Here is why almost nobody survives this bomb."
+      },
+      {
+        "id": "s2",
+        "text": "Rewind. One second on the clock. Look closer at the X ray."
+      },
+      {
+        "id": "s3",
+        "text": "The red wire runs to the timer. But the blue wire runs somewhere else. To a tiny radio receiver."
+      },
+      {
+        "id": "s4",
+        "text": "That receiver is listening for a signal. From the same fake voice that was in her earpiece."
+      },
+      {
+        "id": "s5",
+        "text": "Cut red, and the timer stops, but he can still set it off by radio. Cut blue, and he loses control, but the clock keeps running."
+      },
+      {
+        "id": "s6",
+        "text": "So Vega cuts both. Blue first, to cut him off. Then red, with less than a second left."
+      },
+      {
+        "id": "s7",
+        "text": "Zero. The curtain rises. Nobody in the audience ever knew."
+      },
+      {
+        "id": "s8",
+        "text": "Then the voice in her earpiece speaks, one last time. Nice work, Agent Vega. Now check your coffee."
+      },
+      {
+        "id": "s9",
+        "text": "Who is behind the voice? Comment your theory. The next file opens soon."
+      }
+    ]
   }
 }

@@ -11,6 +11,7 @@ import { SpyPen, spyPenScenes } from "./movies/SpyPen";
 import { KidsBanana, kidsBananaScenes } from "./movies/KidsBanana";
 import { Ep2Disarm60, ep2Scenes } from "./movies/Ep2Disarm60";
 import { Ep3Pen60, ep3Scenes } from "./movies/Ep3Pen60";
+import { Ep4DisarmPart2, ep4Scenes } from "./movies/Ep4DisarmPart2";
 import { KidsCookie, kidsCookieScenes } from "./movies/KidsCookie";
 import { KidsRocket, kidsRocketScenes } from "./movies/KidsRocket";
 
@@ -40,6 +41,14 @@ export const RemotionRoot: React.FC = () => {
           id="Ep3Pen60"
           component={Ep3Pen60}
           durationInFrames={movieLength("ep3-pen60", ep3Scenes)}
+          fps={FPS}
+          width={WIDTH}
+          height={HEIGHT}
+        />
+        <Composition
+          id="Ep4DisarmPart2"
+          component={Ep4DisarmPart2}
+          durationInFrames={movieLength("ep4-disarm-p2", ep4Scenes)}
           fps={FPS}
           width={WIDTH}
           height={HEIGHT}
