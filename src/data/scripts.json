@@ -480,5 +480,201 @@
         "text": "Source, the CIA's own website. Gross, or genius? Follow for a new declassified file every day."
       }
     ]
+  },
+  "ep2-disarm60-de": {
+    "voice": "spy-de",
+    "lines": [
+      {
+        "id": "s1",
+        "text": "Du hast 60 Sekunden, bevor du alles verlierst, und fast niemand wählt den richtigen Draht. Welchen würdest du durchschneiden?"
+      },
+      {
+        "id": "s2",
+        "text": "Agent Vega hat sie unter der Bühne der Stadtoper gefunden. In einer Minute hebt sich der Vorhang."
+      },
+      {
+        "id": "s3",
+        "text": "Drei Drähte. Rot. Blau. Gelb. Einer stoppt die Bombe. Die anderen beiden machen alles schlimmer."
+      },
+      {
+        "id": "s4",
+        "text": "Ihr Techniker flüstert in ihr Headset. Schneide den gelben. Jetzt."
+      },
+      {
+        "id": "s5",
+        "text": "Gelb war eine Falle. Die Uhr läuft jetzt doppelt so schnell."
+      },
+      {
+        "id": "s6",
+        "text": "Denn die Stimme im Headset war nie ihr Techniker. Jemand wollte, dass sie scheitert."
+      },
+      {
+        "id": "s7",
+        "text": "Das Röntgenbild zeigt es. Rot ist scharf. Blau ist scharf. Nur einer davon ist echt."
+      },
+      {
+        "id": "s8",
+        "text": "Das Handbuch hat die Antwort. Schneide immer den. Und der Rest der Seite fehlt."
+      },
+      {
+        "id": "s9",
+        "text": "Fünf Sekunden. Keine Zeit mehr. Sie schneidet den"
+      },
+      {
+        "id": "s10",
+        "text": "Welchen Draht hättest du geschnitten? Rot, oder blau?"
+      },
+      {
+        "id": "s11",
+        "text": "Schreib deine Antwort in die Kommentare. Teil zwei zeigt, wer recht hatte."
+      }
+    ]
+  },
+  "ep2-disarm60-es": {
+    "voice": "spy-es",
+    "lines": [
+      {
+        "id": "s1",
+        "text": "Tienes 60 segundos antes de perderlo todo, y casi nadie elige el cable correcto. ¿Cuál cortarías?"
+      },
+      {
+        "id": "s2",
+        "text": "La agente Vega la encontró bajo el escenario de la ópera de la ciudad. El telón se levanta en un minuto."
+      },
+      {
+        "id": "s3",
+        "text": "Tres cables. Rojo. Azul. Amarillo. Uno detiene la bomba. Los otros dos lo empeoran todo."
+      },
+      {
+        "id": "s4",
+        "text": "Su técnico le susurra por el auricular. Corta el amarillo. Ya."
+      },
+      {
+        "id": "s5",
+        "text": "El amarillo era una trampa. El reloj ahora corre el doble de rápido."
+      },
+      {
+        "id": "s6",
+        "text": "Porque la voz del auricular nunca fue su técnico. Alguien quería que fallara."
+      },
+      {
+        "id": "s7",
+        "text": "La radiografía lo muestra. El rojo está activo. El azul está activo. Solo uno es real."
+      },
+      {
+        "id": "s8",
+        "text": "El manual tiene la respuesta. Corta siempre el. Y el resto de la página no está."
+      },
+      {
+        "id": "s9",
+        "text": "Cinco segundos. No hay tiempo. Ella corta el"
+      },
+      {
+        "id": "s10",
+        "text": "¿Qué cable habrías cortado tú? ¿Rojo, o azul?"
+      },
+      {
+        "id": "s11",
+        "text": "Comenta tu respuesta. La segunda parte revela quién tenía razón."
+      }
+    ]
+  },
+  "ep3-pen60-de": {
+    "voice": "spy-de",
+    "lines": [
+      {
+        "id": "s1",
+        "text": "Du bist schon hundertmal an diesem Zwei-Dollar-Stift vorbeigelaufen, aber niemand weiß, warum neun Wachen ihn nicht stoppen konnten."
+      },
+      {
+        "id": "s2",
+        "text": "Agent Vega hatte eine Nacht, um eine einzige Akte aus dem höchsten Turm der Stadt zu stehlen. Ihre einzige Ausrüstung? Dieser Stift."
+      },
+      {
+        "id": "s3",
+        "text": "Klick eins. Ein Enterhaken. Vierzig Stockwerke, in vier Sekunden."
+      },
+      {
+        "id": "s4",
+        "text": "Wachen auf dem Dach. Klick zwei. Rauch."
+      },
+      {
+        "id": "s5",
+        "text": "Drinnen ein Lasergitter. Klick drei. Ein Schneider, heiß genug, um die Strahlen zu durchtrennen."
+      },
+      {
+        "id": "s6",
+        "text": "Klick vier. Ein Hologramm von Vega steht völlig still, während die echte einfach davongeht."
+      },
+      {
+        "id": "s7",
+        "text": "Sie hat die Akte. Aber die letzte Wache blockiert den einzigen Ausgang."
+      },
+      {
+        "id": "s8",
+        "text": "Neun Wachen erledigt. Eine noch. Klick fünf."
+      },
+      {
+        "id": "s9",
+        "text": "Er schreibt. Sie unterschreibt in seinem Logbuch. Viel Glück beim nächsten Mal."
+      },
+      {
+        "id": "s10",
+        "text": "Als er aufblickt, ist sie verschwunden."
+      },
+      {
+        "id": "s11",
+        "text": "Also, was macht Klick sechs? Schreib deinen Tipp in die Kommentare."
+      }
+    ]
+  },
+  "ep3-pen60-es": {
+    "voice": "spy-es",
+    "lines": [
+      {
+        "id": "s1",
+        "text": "Has pasado junto a este bolígrafo de dos dólares cien veces, pero nadie sabe por qué nueve guardias no pudieron detenerlo."
+      },
+      {
+        "id": "s2",
+        "text": "La agente Vega tenía una noche para robar un solo archivo de la torre más alta de la ciudad. ¿Su único equipo? Este bolígrafo."
+      },
+      {
+        "id": "s3",
+        "text": "Clic uno. Un gancho. Cuarenta pisos, en cuatro segundos."
+      },
+      {
+        "id": "s4",
+        "text": "Guardias en la azotea. Clic dos. Humo."
+      },
+      {
+        "id": "s5",
+        "text": "Adentro, una red de láseres. Clic tres. Un cortador tan caliente que corta los rayos."
+      },
+      {
+        "id": "s6",
+        "text": "Clic cuatro. Un holograma de Vega se queda quieto, mientras la verdadera se aleja."
+      },
+      {
+        "id": "s7",
+        "text": "Tiene el archivo. Pero el último guardia bloquea la única salida."
+      },
+      {
+        "id": "s8",
+        "text": "Nueve guardias fuera. Queda uno. Clic cinco."
+      },
+      {
+        "id": "s9",
+        "text": "Escribe. Ella firma en su libreta. Mejor suerte la próxima vez."
+      },
+      {
+        "id": "s10",
+        "text": "Cuando él levanta la vista, ella ya no está."
+      },
+      {
+        "id": "s11",
+        "text": "Entonces, ¿qué hace el clic seis? Comenta tu respuesta."
+      }
+    ]
   }
 }

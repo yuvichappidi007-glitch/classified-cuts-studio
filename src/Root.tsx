@@ -32,6 +32,44 @@ export const RemotionRoot: React.FC = () => {
         <Still id="AvatarStamp" component={Avatar} width={1080} height={1080} defaultProps={{ variant: "stamp" as const }} />
         <Still id="AvatarIcon" component={Avatar} width={1080} height={1080} defaultProps={{ variant: "icon" as const }} />
       </Folder>
+      <Folder name="Translations">
+        <Composition
+          id="Ep2Disarm60-DE"
+          component={Ep2Disarm60}
+          durationInFrames={movieLength("ep2-disarm60", ep2Scenes, "de")}
+          fps={FPS}
+          width={WIDTH}
+          height={HEIGHT}
+          defaultProps={{ lang: "de" }}
+        />
+        <Composition
+          id="Ep2Disarm60-ES"
+          component={Ep2Disarm60}
+          durationInFrames={movieLength("ep2-disarm60", ep2Scenes, "es")}
+          fps={FPS}
+          width={WIDTH}
+          height={HEIGHT}
+          defaultProps={{ lang: "es" }}
+        />
+        <Composition
+          id="Ep3Pen60-DE"
+          component={Ep3Pen60}
+          durationInFrames={movieLength("ep3-pen60", ep3Scenes, "de")}
+          fps={FPS}
+          width={WIDTH}
+          height={HEIGHT}
+          defaultProps={{ lang: "de" }}
+        />
+        <Composition
+          id="Ep3Pen60-ES"
+          component={Ep3Pen60}
+          durationInFrames={movieLength("ep3-pen60", ep3Scenes, "es")}
+          fps={FPS}
+          width={WIDTH}
+          height={HEIGHT}
+          defaultProps={{ lang: "es" }}
+        />
+      </Folder>
       <Folder name="Season1">
         <Composition
           id="Ep2Disarm60"

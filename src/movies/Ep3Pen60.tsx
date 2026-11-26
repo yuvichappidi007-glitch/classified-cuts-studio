@@ -180,4 +180,4 @@ const scenes: SceneDef[] = [
 ];
 
 export const ep3Scenes = scenes;
-export const Ep3Pen60: React.FC = () => <Movie movie="ep3-pen60" look="spy" scenes={scenes} />;
+export const Ep3Pen60: React.FC<{ lang?: string }> = ({ lang }) => <Movie movie="ep3-pen60" lang={lang} look="spy" scenes={scenes} />;

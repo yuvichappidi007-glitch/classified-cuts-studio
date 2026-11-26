@@ -27,6 +27,14 @@ STYLES = {
             "asetrate=22050*0.93,aresample=44100,atempo=1.0753,"
             "bass=g=4,acompressor=threshold=-18dB:ratio=3,loudnorm=I=-16"),
     # bright, bouncy cartoon narrator (pitched up, a touch faster)
+    # German narrator (Thorsten, 16 kHz model)
+    "spy-de": ("de-thorsten-low/de-thorsten-low.onnx", 0.95,
+               "asetrate=16000*0.95,aresample=44100,atempo=1.0526,"
+               "bass=g=4,acompressor=threshold=-18dB:ratio=3,loudnorm=I=-16"),
+    # Spanish narrator (carlfm, 16 kHz model)
+    "spy-es": ("es-carlfm-x-low/es-carlfm-x-low.onnx", 0.95,
+               "asetrate=16000*0.95,aresample=44100,atempo=1.0526,"
+               "bass=g=4,acompressor=threshold=-18dB:ratio=3,loudnorm=I=-16"),
     "kids": ("en-us-lessac-medium/en-us-lessac-medium.onnx", 0.92,
              "asetrate=22050*1.16,aresample=44100,atempo=0.9310,"
              "acompressor=threshold=-18dB:ratio=3,loudnorm=I=-16"),

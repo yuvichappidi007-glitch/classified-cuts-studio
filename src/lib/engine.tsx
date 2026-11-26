@@ -70,13 +70,16 @@ export type SceneDef = {
   C: React.FC<SceneProps>;
 };
 
-export const sceneLength = (movie: MovieId, s: SceneDef) => {
-  const vo = (durations as Record<string, Record<string, number>>)[movie][s.id] ?? 0;
+/** Script/voice key for a language version, e.g. "ep2-disarm60-de". English = base key. */
+export const langKey = (movie: string, lang?: string) => (lang && lang !== "en" ? `${movie}-${lang}` : movie);
+
+export const sceneLength = (movie: string, s: SceneDef, lang?: string) => {
+  const vo = (durations as Record<string, Record<string, number>>)[langKey(movie, lang)]?.[s.id] ?? 0;
   return Math.ceil(Math.max(s.min, (s.voAt ?? 0.25) + vo + 0.5) * FPS);
 };
 
-export const movieLength = (movie: MovieId, scenes: SceneDef[]) =>
-  scenes.reduce((a, s) => a + sceneLength(movie, s), 0);
+export const movieLength = (movie: string, scenes: SceneDef[], lang?: string) =>
+  scenes.reduce((a, s) => a + sceneLength(movie, s, lang), 0);
 
 /* ------------------------------------------------------------------- audio */
 export const Sfx: React.FC<{ name: string; at?: number; volume?: number }> = ({
@@ -236,15 +239,17 @@ export const Hud: React.FC<{ text: string; at?: number; y?: number; color?: stri
 
 /* ------------------------------------------------------------------- movie */
 export const Movie: React.FC<{
-  movie: MovieId;
+  movie: MovieId | string;
+  lang?: string;
   look: Look;
   scenes: SceneDef[];
   musicVolume?: number;
   overlay?: React.ReactNode;
-}> = ({ movie, look, scenes, musicVolume = 0.22, overlay }) => {
+}> = ({ movie, lang, look, scenes, musicVolume = 0.22, overlay }) => {
+  const key = langKey(movie, lang);
   const { fps } = useVideoConfig();
-  const lines = scripts[movie].lines as { id: string; text: string }[];
-  const vo = (durations as Record<string, Record<string, number>>)[movie];
+  const lines = (scripts as Record<string, { lines: { id: string; text: string }[] }>)[key].lines;
+  const vo = (durations as Record<string, Record<string, number>>)[key];
   let from = 0;
   return (
     <AbsoluteFill style={{ background: look === "spy" ? "#05070d" : "#7fd6ff" }}>
@@ -254,7 +259,7 @@ export const Movie: React.FC<{
         name="Music bed"
       />
       {scenes.map((s) => {
-        const d = sceneLength(movie, s);
+        const d = sceneLength(movie, s, lang);
         const start = from;
         from += d;
         const voAt = s.voAt ?? 0.25;
@@ -265,7 +270,7 @@ export const Movie: React.FC<{
             {look === "spy" ? <SpyGrade /> : null}
             {line ? (
               <Sequence from={Math.round(voAt * fps)} name={`VO ${s.id}`}>
-                <Audio src={staticFile(`vo/${movie}-${s.id}.wav`)} volume={1} />
+                <Audio src={staticFile(`vo/${key}-${s.id}.wav`)} volume={1} />
                 <CaptionWords text={line.text} voDur={vo[s.id]} look={look} />
               </Sequence>
             ) : null}

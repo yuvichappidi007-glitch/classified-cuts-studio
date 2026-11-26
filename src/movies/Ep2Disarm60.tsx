@@ -108,7 +108,7 @@ const S3: React.FC<SceneProps> = () => {
         <Bunker />
         <LiveBomb id="s3" x={540} y={820} s={1.45} />
         {labels.map((l, i) => (
-          <text key={l.t} x={540} y={1540 + i * 80} textAnchor="middle" fontFamily="Bebas Neue" fontSize={76} fill={l.c} opacity={tween(f, [l.at, l.at + 0.2], [0, 1])}>
+          <text key={l.t} x={540} y={1600 + i * 72} textAnchor="middle" fontFamily="Bebas Neue" fontSize={76} fill={l.c} opacity={tween(f, [l.at, l.at + 0.2], [0, 1])}>
             {l.t}
           </text>
         ))}
@@ -300,18 +300,23 @@ const scenes: SceneDef[] = [
   { id: "s11", min: 6.2, voAt: 0.6, C: S11 },
 ];
 
-{
+/** Recompute scene starts + clock key moments for a language version (voice lengths differ). */
+const computeTimeline = (lang?: string) => {
   let acc = 0;
   for (const s of scenes) {
     starts[s.id] = acc;
-    acc += sceneLength(MOVIE, s);
+    acc += sceneLength(MOVIE, s, lang);
   }
   clock = {
     cut: starts.s5 / FPS + CUT_AT,
     snip: (starts.s10 - 0.25 * FPS) / FPS,
     reset: starts.s11 / FPS,
   };
-}
+};
+computeTimeline();
 
 export const ep2Scenes = scenes;
-export const Ep2Disarm60: React.FC = () => <Movie movie={MOVIE} look="spy" scenes={scenes} overlay={<CornerClock />} />;
+export const Ep2Disarm60: React.FC<{ lang?: string }> = ({ lang }) => {
+  computeTimeline(lang);
+  return <Movie movie={MOVIE} lang={lang} look="spy" scenes={scenes} overlay={<CornerClock />} />;
+};
