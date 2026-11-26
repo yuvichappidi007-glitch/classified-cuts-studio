@@ -4,6 +4,8 @@ import { Avatar } from "./stills/Avatar";
 import { FactCat, factCatScenes } from "./movies/FactCat";
 import { FactDragonfly, factDragonflyScenes } from "./movies/FactDragonfly";
 import { FactRat, factRatScenes } from "./movies/FactRat";
+import { FactPigeon, factPigeonScenes } from "./movies/FactPigeon";
+import { FactTiger, factTigerScenes } from "./movies/FactTiger";
 import { FPS, HEIGHT, WIDTH, movieLength } from "./lib/engine";
 import { SpyCoffee, spyCoffeeScenes } from "./movies/SpyCoffee";
 import { SpyDisarm, spyDisarmScenes } from "./movies/SpyDisarm";
@@ -22,6 +24,8 @@ export const RemotionRoot: React.FC = () => {
         <Composition id="FactCat" component={FactCat} durationInFrames={movieLength("fact-cat", factCatScenes)} fps={FPS} width={WIDTH} height={HEIGHT} />
         <Composition id="FactDragonfly" component={FactDragonfly} durationInFrames={movieLength("fact-dragonfly", factDragonflyScenes)} fps={FPS} width={WIDTH} height={HEIGHT} />
         <Composition id="FactRat" component={FactRat} durationInFrames={movieLength("fact-rat", factRatScenes)} fps={FPS} width={WIDTH} height={HEIGHT} />
+        <Composition id="FactPigeon" component={FactPigeon} durationInFrames={movieLength("fact-pigeon", factPigeonScenes)} fps={FPS} width={WIDTH} height={HEIGHT} />
+        <Composition id="FactTiger" component={FactTiger} durationInFrames={movieLength("fact-tiger", factTigerScenes)} fps={FPS} width={WIDTH} height={HEIGHT} />
       </Folder>
       <Folder name="Branding">
         <Still id="AvatarVega" component={Avatar} width={1080} height={1080} defaultProps={{ variant: "vega" as const }} />

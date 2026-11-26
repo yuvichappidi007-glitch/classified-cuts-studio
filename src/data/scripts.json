@@ -422,5 +422,63 @@
         "text": "Who is behind the voice? Comment your theory. The next file opens soon."
       }
     ]
+  },
+  "fact-pigeon": {
+    "voice": "spy",
+    "lines": [
+      {
+        "id": "s1",
+        "text": "You have never looked twice at a pigeon, but why did the CIA risk a spy camera on one during the Cold War?"
+      },
+      {
+        "id": "s2",
+        "text": "The CIA's Office of Research and Development built a camera so tiny and light, a pigeon could carry it."
+      },
+      {
+        "id": "s3",
+        "text": "It was strapped to the bird's chest, with a little harness."
+      },
+      {
+        "id": "s4",
+        "text": "The pigeon was released over a secret area in a foreign country. The camera snapped pictures, as the bird flew back home."
+      },
+      {
+        "id": "s5",
+        "text": "Why a pigeon? Because they are everywhere. Who would ever think a pigeon was a spy?"
+      },
+      {
+        "id": "s6",
+        "text": "Source, the CIA's own website. What animal would you trust with a spy camera? Follow for a new declassified file every day."
+      }
+    ]
+  },
+  "fact-tiger": {
+    "voice": "spy",
+    "lines": [
+      {
+        "id": "s1",
+        "text": "This 10 centimeter spy sensor could feel you walking 300 meters away, but you would never touch it. Why?"
+      },
+      {
+        "id": "s2",
+        "text": "During the Vietnam War, CIA scientists needed to watch who was moving through the jungle."
+      },
+      {
+        "id": "s3",
+        "text": "So they disguised a sensor as something nobody wants to touch. Tiger droppings."
+      },
+      {
+        "id": "s4",
+        "text": "It felt and counted the vibrations of passing people, vehicles and animals, up to 300 meters away."
+      },
+      {
+        "id": "s5",
+        "text": "Just 10 point 3 centimeters long, with tiny power cells and a built in antenna, it sent its data out in coded pulses."
+      },
+      {
+        "id": "s6",
+        "text": "Source, the CIA's own website. Gross, or genius? Follow for a new declassified file every day."
+      }
+    ]
   }
 }
