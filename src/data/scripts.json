@@ -294,5 +294,92 @@
         "text": "So what does click six do? Comment your guess."
       }
     ]
+  },
+  "fact-cat": {
+    "voice": "spy",
+    "lines": [
+      {
+        "id": "s1",
+        "text": "You have been told the CIA spy cat died. Almost nobody knows why that story was never true."
+      },
+      {
+        "id": "s2",
+        "text": "In 1964, CIA scientists hid a microphone in a cat's ear, and a tiny radio transmitter under its fur."
+      },
+      {
+        "id": "s3",
+        "text": "The plan. Let the cat stroll up to secret conversations on park benches, and listen in."
+      },
+      {
+        "id": "s4",
+        "text": "The technology worked. The cat did not. It went wherever it wanted. Like every cat, ever."
+      },
+      {
+        "id": "s5",
+        "text": "The program ended in 1967, and never ran a real mission. The famous taxi story? The CIA says a former official admitted it was a joke."
+      },
+      {
+        "id": "s6",
+        "text": "Source, the CIA's own website. Would you trust a cat with a secret? Follow for a new declassified file every day."
+      }
+    ]
+  },
+  "fact-dragonfly": {
+    "voice": "spy",
+    "lines": [
+      {
+        "id": "s1",
+        "text": "You would swat this 1970s CIA spy dragonfly in a second, but why did a 5 mile breeze make it fail?"
+      },
+      {
+        "id": "s2",
+        "text": "They called it the Insectothopter. A tiny listening device, disguised as a dragonfly."
+      },
+      {
+        "id": "s3",
+        "text": "The first choice was a bumblebee. But bees fly in crazy zigzags, and people swat at them."
+      },
+      {
+        "id": "s4",
+        "text": "The dragonfly had a tiny engine to flap its wings, and it was steered by a laser beam. It could fly 200 meters in 60 seconds."
+      },
+      {
+        "id": "s5",
+        "text": "The catch? Any crosswind over five miles an hour blew it off course. It never became operational."
+      },
+      {
+        "id": "s6",
+        "text": "Source, the CIA's own website. What animal would you turn into a spy? Follow for a new declassified file every day."
+      }
+    ]
+  },
+  "fact-rat": {
+    "voice": "spy",
+    "lines": [
+      {
+        "id": "s1",
+        "text": "You would never pick up a dead rat, which is why Cold War spies risked their secrets inside them. But how did they stop cats?"
+      },
+      {
+        "id": "s2",
+        "text": "A dead drop lets a spy leave a message for someone, without ever meeting them."
+      },
+      {
+        "id": "s3",
+        "text": "The trick is to hide it inside something so disgusting, nobody would ever touch it."
+      },
+      {
+        "id": "s4",
+        "text": "So the rat was hollowed out, the message sealed inside, then sewn back up and left at a secret spot."
+      },
+      {
+        "id": "s5",
+        "text": "One problem. Hungry cats. So officers doused the rats in a smell that cats hate."
+      },
+      {
+        "id": "s6",
+        "text": "Source, the CIA's own website. Gross, or genius? Follow for a new declassified file every day."
+      }
+    ]
   }
 }
