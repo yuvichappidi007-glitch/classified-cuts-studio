@@ -545,3 +545,93 @@ export const Notebook: React.FC<{ x: number; y: number; s?: number; ink?: number
     />
   </g>
 );
+
+/* ---------------------------------------------------- season-1 additions */
+export const Opera: React.FC<{ spot?: number }> = ({ spot = 1 }) => {
+  const frame = useCurrentFrame();
+  return (
+    <g>
+      <rect width="1080" height="1920" fill="#0b0508" />
+      {/* balcony lights */}
+      {Array.from({ length: 9 }, (_, i) => (
+        <circle key={i} cx={60 + i * 120} cy={260} r={10} fill="#ffcf8a" opacity={0.5 + 0.3 * Math.sin(frame / 9 + i)} />
+      ))}
+      {/* curtains */}
+      {[0, 1].map((side) => (
+        <g key={side} transform={side ? "translate(1080 0) scale(-1 1)" : undefined}>
+          <path d="M0 300 L300 300 Q260 900 330 1460 L0 1460 Z" fill="#6b0f1e" />
+          {Array.from({ length: 5 }, (_, k) => (
+            <path key={k} d={`M${40 + k * 55} 300 Q${20 + k * 55} 900 ${60 + k * 60} 1460`} stroke="#4a0914" strokeWidth={14} fill="none" />
+          ))}
+        </g>
+      ))}
+      <path d="M0 300 L1080 300 L1080 420 Q540 470 0 420 Z" fill="#7d1325" />
+      <rect x={0} y={300} width={1080} height={16} fill={GOLD} opacity={0.6} />
+      {/* spotlight */}
+      <path d="M540 300 L340 1460 L740 1460 Z" fill="#fff4d6" opacity={0.07 * spot} />
+      <ellipse cx={540} cy={1460} rx={240} ry={40} fill="#fff4d6" opacity={0.15 * spot} />
+      {/* stage boards */}
+      <rect x={0} y={1460} width={1080} height={460} fill="#2a1a10" />
+      {Array.from({ length: 8 }, (_, i) => (
+        <line key={i} x1={0} y1={1490 + i * 55} x2={1080} y2={1490 + i * 55} stroke="#1a0f08" strokeWidth={5} />
+      ))}
+    </g>
+  );
+};
+
+export const Earpiece: React.FC<{ x: number; y: number; color?: string; label: string; level?: number }> = ({
+  x,
+  y,
+  color = NEON,
+  label,
+  level = 1,
+}) => {
+  const frame = useCurrentFrame();
+  return (
+    <g transform={`translate(${x} ${y})`}>
+      <rect x={-380} y={-130} width={760} height={260} rx={24} fill="rgba(2,10,20,0.85)" stroke={color} strokeWidth={4} />
+      {Array.from({ length: 28 }, (_, i) => {
+        const h = (20 + Math.abs(Math.sin(frame / 3 + i * 0.7) * 70 + rand(i + frame) * 15)) * level;
+        return <rect key={i} x={-340 + i * 24.5} y={-20 - h / 2} width={14} height={h} rx={6} fill={color} opacity={0.85} />;
+      })}
+      <text x={0} y={100} textAnchor="middle" fontFamily="Share Tech Mono" fontSize={44} fill={color} letterSpacing={3}>
+        {label}
+      </text>
+    </g>
+  );
+};
+
+export const Tower: React.FC<{ litTop?: boolean }> = ({ litTop = true }) => {
+  const frame = useCurrentFrame();
+  return (
+    <g>
+      <rect x={380} y={360} width={320} height={1600} fill="#0c1428" stroke={NEON} strokeOpacity={0.35} strokeWidth={4} />
+      <path d="M380 360 L540 200 L700 360 Z" fill="#0c1428" stroke={NEON} strokeOpacity={0.35} strokeWidth={4} />
+      <line x1={540} y1={200} x2={540} y2={80} stroke="#0c1428" strokeWidth={10} />
+      <circle cx={540} cy={78} r={10} fill={RED} opacity={Math.floor(frame / 15) % 2 ? 1 : 0.3} />
+      {Array.from({ length: 26 }, (_, r) =>
+        Array.from({ length: 4 }, (_, c) => (
+          <rect
+            key={`${r}-${c}`}
+            x={405 + c * 72}
+            y={400 + r * 58}
+            width={48}
+            height={30}
+            fill={litTop && r === 1 && c === 2 ? GOLD : rand(r * 9 + c) > 0.55 ? "#5fb8ff" : "#16213d"}
+            opacity={0.7}
+          />
+        )),
+      )}
+    </g>
+  );
+};
+
+export const Folder: React.FC<{ x: number; y: number; s?: number; rot?: number }> = ({ x, y, s = 1, rot = 0 }) => (
+  <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${s})`}>
+    <path d="M-110 -80 L-40 -80 L-25 -100 L110 -100 L110 80 L-110 80 Z" fill="#c9a26b" stroke="#000" strokeWidth={5} />
+    <rect x={-80} y={-30} width={160} height={50} fill="none" stroke={RED} strokeWidth={6} transform="rotate(-8)" />
+    <text x={0} y={5} textAnchor="middle" fontFamily="Bebas Neue" fontSize={40} fill={RED} transform="rotate(-8)">
+      TOP SECRET
+    </text>
+  </g>
+);

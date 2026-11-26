@@ -17,7 +17,7 @@ import {
   Smoke,
 } from "../spy/art";
 
-const PenCloseUp: React.FC<{ clicks: number[]; spin?: number }> = ({ clicks, spin = 0 }) => {
+export const PenCloseUp: React.FC<{ clicks: number[]; spin?: number }> = ({ clicks, spin = 0 }) => {
   const f = useCurrentFrame();
   const t = f / FPS;
   const press = clicks.some((c) => t >= c && t < c + 0.12) ? 1 : 0;
@@ -30,7 +30,7 @@ const PenCloseUp: React.FC<{ clicks: number[]; spin?: number }> = ({ clicks, spi
   );
 };
 
-const Guard: React.FC<{ x: number; y: number; s?: number; run?: number; flip?: boolean; opacity?: number }> = ({
+export const Guard: React.FC<{ x: number; y: number; s?: number; run?: number; flip?: boolean; opacity?: number }> = ({
   x,
   y,
   s = 1,
@@ -74,7 +74,7 @@ const S1: React.FC<SceneProps> = () => {
 };
 
 /* S2 — click 1: grappling hook off the roof */
-const S2: React.FC<SceneProps> = () => {
+export const PenS2: React.FC<SceneProps> = () => {
   const f = useCurrentFrame();
   const fire = 0.9;
   const scroll = f * 22;
@@ -102,7 +102,7 @@ const S2: React.FC<SceneProps> = () => {
 };
 
 /* S3 — click 2: smoke screen */
-const S3: React.FC<SceneProps> = () => {
+export const PenS3: React.FC<SceneProps> = () => {
   const f = useCurrentFrame();
   const puff = 0.8;
   const st = Math.max(0, f / FPS - puff);
@@ -125,7 +125,7 @@ const S3: React.FC<SceneProps> = () => {
 };
 
 /* S4 — click 3: laser cutter through the laser grid */
-const S4: React.FC<SceneProps> = () => {
+export const PenS4: React.FC<SceneProps> = () => {
   const f = useCurrentFrame();
   const on = 0.8;
   const cut = tween(f, [on + 0.2, on + 1.8], [0, 1]);
@@ -159,7 +159,7 @@ const S4: React.FC<SceneProps> = () => {
 };
 
 /* S5 — click 4: hologram decoy */
-const S5: React.FC<SceneProps> = () => {
+export const PenS5: React.FC<SceneProps> = () => {
   const f = useCurrentFrame();
   const on = 0.8;
   const holo = tween(f, [on, on + 0.4], [0, 1]);
@@ -236,10 +236,10 @@ const S7: React.FC<SceneProps> = ({ d }) => {
 
 const scenes: SceneDef[] = [
   { id: "s1", min: 3.9, voAt: 0.4, C: S1 },
-  { id: "s2", min: 4.4, voAt: 0.6, C: S2 },
-  { id: "s3", min: 4.2, voAt: 0.5, C: S3 },
-  { id: "s4", min: 4.2, voAt: 0.5, C: S4 },
-  { id: "s5", min: 4.6, voAt: 0.5, C: S5 },
+  { id: "s2", min: 4.4, voAt: 0.6, C: PenS2 },
+  { id: "s3", min: 4.2, voAt: 0.5, C: PenS3 },
+  { id: "s4", min: 4.2, voAt: 0.5, C: PenS4 },
+  { id: "s5", min: 4.6, voAt: 0.5, C: PenS5 },
   { id: "s6", min: 5.6, voAt: 0.3, C: S6 },
   { id: "s7", min: 4.4, voAt: 0.4, C: S7 },
 ];

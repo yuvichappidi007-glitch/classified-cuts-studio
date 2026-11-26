@@ -5,12 +5,32 @@ import { SpyCoffee, spyCoffeeScenes } from "./movies/SpyCoffee";
 import { SpyDisarm, spyDisarmScenes } from "./movies/SpyDisarm";
 import { SpyPen, spyPenScenes } from "./movies/SpyPen";
 import { KidsBanana, kidsBananaScenes } from "./movies/KidsBanana";
+import { Ep2Disarm60, ep2Scenes } from "./movies/Ep2Disarm60";
+import { Ep3Pen60, ep3Scenes } from "./movies/Ep3Pen60";
 import { KidsCookie, kidsCookieScenes } from "./movies/KidsCookie";
 import { KidsRocket, kidsRocketScenes } from "./movies/KidsRocket";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="Season1">
+        <Composition
+          id="Ep2Disarm60"
+          component={Ep2Disarm60}
+          durationInFrames={movieLength("ep2-disarm60", ep2Scenes)}
+          fps={FPS}
+          width={WIDTH}
+          height={HEIGHT}
+        />
+        <Composition
+          id="Ep3Pen60"
+          component={Ep3Pen60}
+          durationInFrames={movieLength("ep3-pen60", ep3Scenes)}
+          fps={FPS}
+          width={WIDTH}
+          height={HEIGHT}
+        />
+      </Folder>
       <Folder name="Spy">
         <Composition
           id="SpyCoffeeHeist"

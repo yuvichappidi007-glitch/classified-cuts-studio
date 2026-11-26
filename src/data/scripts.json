@@ -2,73 +2,297 @@
   "spy-coffee": {
     "voice": "spy",
     "lines": [
-      { "id": "s1", "text": "This coffee is worth forty million dollars." },
-      { "id": "s2", "text": "Agent Vega has one job. Swap the cup, before the courier takes a sip." },
-      { "id": "s3", "text": "Hidden in the lid, a microchip with the name of every agent alive." },
-      { "id": "s4", "text": "Three. Two. Swap." },
-      { "id": "s5", "text": "A clean escape. Except, the chip is gone." },
-      { "id": "s6", "text": "Because the barista ordered first." },
-      { "id": "s7", "text": "Your coffee is ready, Agent. Who is the real spy? Tell me below." }
+      {
+        "id": "s1",
+        "text": "This coffee is worth forty million dollars."
+      },
+      {
+        "id": "s2",
+        "text": "Agent Vega has one job. Swap the cup, before the courier takes a sip."
+      },
+      {
+        "id": "s3",
+        "text": "Hidden in the lid, a microchip with the name of every agent alive."
+      },
+      {
+        "id": "s4",
+        "text": "Three. Two. Swap."
+      },
+      {
+        "id": "s5",
+        "text": "A clean escape. Except, the chip is gone."
+      },
+      {
+        "id": "s6",
+        "text": "Because the barista ordered first."
+      },
+      {
+        "id": "s7",
+        "text": "Your coffee is ready, Agent. Who is the real spy? Tell me below."
+      }
     ]
   },
   "spy-disarm": {
     "voice": "spy",
     "lines": [
-      { "id": "s1", "text": "You have thirty seconds. So does this video." },
-      { "id": "s2", "text": "Three wires. One stops the bomb. The other two, don't." },
-      { "id": "s3", "text": "Yellow was a trap. Now the clock runs twice as fast." },
-      { "id": "s4", "text": "The X ray shows red and blue. Both live. The manual? Torn in half." },
-      { "id": "s5", "text": "No more time. I'm cutting the" },
-      { "id": "s6", "text": "Which wire would you cut? Red, or blue?" },
-      { "id": "s7", "text": "Comment now. Wrong answers restart the clock." }
+      {
+        "id": "s1",
+        "text": "You have thirty seconds. So does this video."
+      },
+      {
+        "id": "s2",
+        "text": "Three wires. One stops the bomb. The other two, don't."
+      },
+      {
+        "id": "s3",
+        "text": "Yellow was a trap. Now the clock runs twice as fast."
+      },
+      {
+        "id": "s4",
+        "text": "The X ray shows red and blue. Both live. The manual? Torn in half."
+      },
+      {
+        "id": "s5",
+        "text": "No more time. I'm cutting the"
+      },
+      {
+        "id": "s6",
+        "text": "Which wire would you cut? Red, or blue?"
+      },
+      {
+        "id": "s7",
+        "text": "Comment now. Wrong answers restart the clock."
+      }
     ]
   },
   "spy-pen": {
     "voice": "spy",
     "lines": [
-      { "id": "s1", "text": "This pen saved the world. Five times. In one night." },
-      { "id": "s2", "text": "Click one. Grappling hook." },
-      { "id": "s3", "text": "Click two. Smoke screen." },
-      { "id": "s4", "text": "Click three. Laser cutter." },
-      { "id": "s5", "text": "Click four. Hologram decoy." },
-      { "id": "s6", "text": "Click five. It writes. She signs the guard's notebook. Better luck next time." },
-      { "id": "s7", "text": "What does click six do? Comment your guess." }
+      {
+        "id": "s1",
+        "text": "This pen saved the world. Five times. In one night."
+      },
+      {
+        "id": "s2",
+        "text": "Click one. Grappling hook."
+      },
+      {
+        "id": "s3",
+        "text": "Click two. Smoke screen."
+      },
+      {
+        "id": "s4",
+        "text": "Click three. Laser cutter."
+      },
+      {
+        "id": "s5",
+        "text": "Click four. Hologram decoy."
+      },
+      {
+        "id": "s6",
+        "text": "Click five. It writes. She signs the guard's notebook. Better luck next time."
+      },
+      {
+        "id": "s7",
+        "text": "What does click six do? Comment your guess."
+      }
     ]
   },
   "kids-banana": {
     "voice": "kids",
     "lines": [
-      { "id": "s1", "text": "Uh oh! A banana peel!" },
-      { "id": "s2", "text": "Grandpa Gus is not falling for that. Not today, banana!" },
-      { "id": "s3", "text": "Hup! Hup! Hooray! He jumps them all!" },
-      { "id": "s4", "text": "But wait. A skateboard? Whoaaa!" },
-      { "id": "s5", "text": "Bonk! Bonk! Bonk! Everybody slips except Grandpa!" },
-      { "id": "s6", "text": "Grandpa wins! Time for a banana snack." },
-      { "id": "s7", "text": "Uh oh. Who slips next? Tell us in the comments!" }
+      {
+        "id": "s1",
+        "text": "Uh oh! A banana peel!"
+      },
+      {
+        "id": "s2",
+        "text": "Grandpa Gus is not falling for that. Not today, banana!"
+      },
+      {
+        "id": "s3",
+        "text": "Hup! Hup! Hooray! He jumps them all!"
+      },
+      {
+        "id": "s4",
+        "text": "But wait. A skateboard? Whoaaa!"
+      },
+      {
+        "id": "s5",
+        "text": "Bonk! Bonk! Bonk! Everybody slips except Grandpa!"
+      },
+      {
+        "id": "s6",
+        "text": "Grandpa wins! Time for a banana snack."
+      },
+      {
+        "id": "s7",
+        "text": "Uh oh. Who slips next? Tell us in the comments!"
+      }
     ]
   },
   "kids-cookie": {
     "voice": "kids",
     "lines": [
-      { "id": "s1", "text": "One last cookie. One very hungry cat." },
-      { "id": "s2", "text": "Plan A. Jump! Splat!" },
-      { "id": "s3", "text": "Plan B. A super tall pillow tower! Wobble, wobble!" },
-      { "id": "s4", "text": "Plan C. Balloons! Up, up, up! Pop!" },
-      { "id": "s5", "text": "Plan D. The mega spoon catapult! Boing!" },
-      { "id": "s6", "text": "Yes! The lid is open! But Mousey got there first!" },
-      { "id": "s7", "text": "Who should get the cookie? Cat, or mouse?" }
+      {
+        "id": "s1",
+        "text": "One last cookie. One very hungry cat."
+      },
+      {
+        "id": "s2",
+        "text": "Plan A. Jump! Splat!"
+      },
+      {
+        "id": "s3",
+        "text": "Plan B. A super tall pillow tower! Wobble, wobble!"
+      },
+      {
+        "id": "s4",
+        "text": "Plan C. Balloons! Up, up, up! Pop!"
+      },
+      {
+        "id": "s5",
+        "text": "Plan D. The mega spoon catapult! Boing!"
+      },
+      {
+        "id": "s6",
+        "text": "Yes! The lid is open! But Mousey got there first!"
+      },
+      {
+        "id": "s7",
+        "text": "Who should get the cookie? Cat, or mouse?"
+      }
     ]
   },
   "kids-rocket": {
     "voice": "kids",
     "lines": [
-      { "id": "s1", "text": "Three, two, one, burp!" },
-      { "id": "s2", "text": "Meet Milo. His cardboard rocket runs on burps!" },
-      { "id": "s3", "text": "One sip, one tiny burp. Nothing happens." },
-      { "id": "s4", "text": "Bigger sip! Bigger burp! The rocket hops!" },
-      { "id": "s5", "text": "Uh oh. Buddy found the soda." },
-      { "id": "s6", "text": "Mega burp! Buddy, no!" },
-      { "id": "s7", "text": "Buddy is going to the moon! Where will he land? Comment below!" }
+      {
+        "id": "s1",
+        "text": "Three, two, one, burp!"
+      },
+      {
+        "id": "s2",
+        "text": "Meet Milo. His cardboard rocket runs on burps!"
+      },
+      {
+        "id": "s3",
+        "text": "One sip, one tiny burp. Nothing happens."
+      },
+      {
+        "id": "s4",
+        "text": "Bigger sip! Bigger burp! The rocket hops!"
+      },
+      {
+        "id": "s5",
+        "text": "Uh oh. Buddy found the soda."
+      },
+      {
+        "id": "s6",
+        "text": "Mega burp! Buddy, no!"
+      },
+      {
+        "id": "s7",
+        "text": "Buddy is going to the moon! Where will he land? Comment below!"
+      }
+    ]
+  },
+  "ep2-disarm60": {
+    "voice": "spy",
+    "lines": [
+      {
+        "id": "s1",
+        "text": "You have 60 seconds before you lose everything, and almost nobody picks the right wire. Which one would you cut?"
+      },
+      {
+        "id": "s2",
+        "text": "Agent Vega found it under the stage of the city opera. The curtain rises in one minute."
+      },
+      {
+        "id": "s3",
+        "text": "Three wires. Red. Blue. Yellow. One of them stops it. The other two make it worse."
+      },
+      {
+        "id": "s4",
+        "text": "Her tech whispers in her earpiece. Cut the yellow. Now."
+      },
+      {
+        "id": "s5",
+        "text": "Yellow was a trap. The clock just started running twice as fast."
+      },
+      {
+        "id": "s6",
+        "text": "Because the voice in her earpiece was never her tech. Someone wanted her to fail."
+      },
+      {
+        "id": "s7",
+        "text": "The X ray shows it. Red is live. Blue is live. Only one of them is real."
+      },
+      {
+        "id": "s8",
+        "text": "The manual has the answer. Always cut the. And the rest of the page is gone."
+      },
+      {
+        "id": "s9",
+        "text": "Five seconds. No more time. She cuts the"
+      },
+      {
+        "id": "s10",
+        "text": "Which wire would you have cut? Red, or blue?"
+      },
+      {
+        "id": "s11",
+        "text": "Comment your answer. Part two shows who was right."
+      }
+    ]
+  },
+  "ep3-pen60": {
+    "voice": "spy",
+    "lines": [
+      {
+        "id": "s1",
+        "text": "You have walked past this 2 dollar pen a hundred times, but nobody knows why 9 guards failed to stop it."
+      },
+      {
+        "id": "s2",
+        "text": "Agent Vega had one night to steal one file from the tallest tower in the city. Her only gear? This pen."
+      },
+      {
+        "id": "s3",
+        "text": "Click one. A grappling line. Forty floors, in four seconds."
+      },
+      {
+        "id": "s4",
+        "text": "Guards on the roof. Click two. Smoke."
+      },
+      {
+        "id": "s5",
+        "text": "Inside, a laser grid. Click three. A cutter, hot enough to slice the beams."
+      },
+      {
+        "id": "s6",
+        "text": "Click four. A hologram of Vega stands perfectly still, while the real one walks away."
+      },
+      {
+        "id": "s7",
+        "text": "She has the file. But the last guard is blocking the only exit."
+      },
+      {
+        "id": "s8",
+        "text": "Nine guards down. One to go. Click five."
+      },
+      {
+        "id": "s9",
+        "text": "It writes. She signs his logbook. Better luck next time."
+      },
+      {
+        "id": "s10",
+        "text": "By the time he looks up, she is gone."
+      },
+      {
+        "id": "s11",
+        "text": "So what does click six do? Comment your guess."
+      }
     ]
   }
 }
