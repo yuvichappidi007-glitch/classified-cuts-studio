@@ -676,5 +676,58 @@
         "text": "Entonces, ¿qué hace el clic seis? Comenta tu respuesta."
       }
     ]
+  },
+  "ep5-handler": {
+    "voice": "spy",
+    "lines": [
+      {
+        "id": "s1",
+        "text": "You would never check under a coffee lid, but Vega did, and the chip she lost 3 days ago was still sending every move. Why?"
+      },
+      {
+        "id": "s2",
+        "text": "Under the lid. A microchip. The same one the barista stole."
+      },
+      {
+        "id": "s3",
+        "text": "And it is still transmitting. Every step she took, someone was listening."
+      },
+      {
+        "id": "s4",
+        "text": "But that is not the real problem. The signal leads back here. Café Noir."
+      },
+      {
+        "id": "s5",
+        "text": "Three people were inside. One of them is the voice."
+      },
+      {
+        "id": "s6",
+        "text": "The courier? Fast asleep."
+      },
+      {
+        "id": "s7",
+        "text": "The barista? Gone. Apron still swinging."
+      },
+      {
+        "id": "s8",
+        "text": "Which leaves the one person Vega never suspected."
+      },
+      {
+        "id": "s9",
+        "text": "Her own handler. The man who gives her every mission."
+      },
+      {
+        "id": "s10",
+        "text": "Good morning, Agent Vega, he says. Enjoy the coffee?"
+      },
+      {
+        "id": "s11",
+        "text": "She crushes the chip. Now he cannot hear her. But she cannot hear him either."
+      },
+      {
+        "id": "s12",
+        "text": "Can Vega trust anyone now? Comment who you think is next."
+      }
+    ]
   }
 }

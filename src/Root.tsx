@@ -14,6 +14,7 @@ import { KidsBanana, kidsBananaScenes } from "./movies/KidsBanana";
 import { Ep2Disarm60, ep2Scenes } from "./movies/Ep2Disarm60";
 import { Ep3Pen60, ep3Scenes } from "./movies/Ep3Pen60";
 import { Ep4DisarmPart2, ep4Scenes } from "./movies/Ep4DisarmPart2";
+import { Ep5Handler, ep5Scenes } from "./movies/Ep5Handler";
 import { KidsCookie, kidsCookieScenes } from "./movies/KidsCookie";
 import { KidsRocket, kidsRocketScenes } from "./movies/KidsRocket";
 
@@ -91,6 +92,14 @@ export const RemotionRoot: React.FC = () => {
           id="Ep4DisarmPart2"
           component={Ep4DisarmPart2}
           durationInFrames={movieLength("ep4-disarm-p2", ep4Scenes)}
+          fps={FPS}
+          width={WIDTH}
+          height={HEIGHT}
+        />
+        <Composition
+          id="Ep5Handler"
+          component={Ep5Handler}
+          durationInFrames={movieLength("ep5-handler", ep5Scenes)}
           fps={FPS}
           width={WIDTH}
           height={HEIGHT}
