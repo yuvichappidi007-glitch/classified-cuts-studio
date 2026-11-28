@@ -729,5 +729,128 @@
         "text": "Can Vega trust anyone now? Comment who you think is next."
       }
     ]
+  },
+  "ep6-barista": {
+    "voice": "spy",
+    "lines": [
+      {
+        "id": "s1",
+        "text": "You would never drink a coffee left for you on a rooftop, but Vega did, because 3 words on the cup could save her life. Why?"
+      },
+      {
+        "id": "s2",
+        "text": "Nobody followed her up here. But the cup is still warm."
+      },
+      {
+        "id": "s3",
+        "text": "Her handler just burned her. And on the sleeve, three words. Trust me. B."
+      },
+      {
+        "id": "s4",
+        "text": "But here is the twist. B is the barista. The thief who stole her chip."
+      },
+      {
+        "id": "s5",
+        "text": "Three days ago, she swapped the cups right under Vega's nose."
+      },
+      {
+        "id": "s6",
+        "text": "Midnight. Café Noir. Chairs up. Lights off."
+      },
+      {
+        "id": "s7",
+        "text": "The barista steps out from the dark, hands up. No weapon."
+      },
+      {
+        "id": "s8",
+        "text": "Then she flips her apron. A badge. Internal Affairs."
+      },
+      {
+        "id": "s9",
+        "text": "She was never stealing the chip. She was planting it, to catch the handler."
+      },
+      {
+        "id": "s10",
+        "text": "Then two red dots slide across the window."
+      },
+      {
+        "id": "s11",
+        "text": "He found them both. The barista whispers one word. Run."
+      },
+      {
+        "id": "s12",
+        "text": "So who is really on Vega's side? Comment barista or handler, and follow so you don't miss part 7."
+      }
+    ]
+  },
+  "fact-corona": {
+    "voice": "spy",
+    "lines": [
+      {
+        "id": "s1",
+        "text": "Your plane gets one shot to catch spy film falling from space. Miss, and you fail. But how?"
+      },
+      {
+        "id": "s2",
+        "text": "This was CORONA, a secret CIA satellite the public knew as a science program."
+      },
+      {
+        "id": "s3",
+        "text": "From orbit it photographed the Soviet Union, then dropped its film in a capsule on a parachute."
+      },
+      {
+        "id": "s4",
+        "text": "Over the Pacific, a plane with a trapeze hook snagged the parachute and reeled it in."
+      },
+      {
+        "id": "s5",
+        "text": "But the first 13 missions failed to bring back a single usable image."
+      },
+      {
+        "id": "s6",
+        "text": "Then, in August 1960, mission 14 worked. One mission beat all earlier U-2 spy flights combined."
+      },
+      {
+        "id": "s7",
+        "text": "Source, the CIA museum. Could you make that catch?"
+      }
+    ]
+  },
+  "fact-catfish": {
+    "voice": "spy",
+    "lines": [
+      {
+        "id": "s1",
+        "text": "You'd never look twice at this 61 centimeter catfish. But the CIA built it to spy. What was it after?"
+      },
+      {
+        "id": "s2",
+        "text": "Meet Charlie. A robot fish the CIA built in the 1990s."
+      },
+      {
+        "id": "s3",
+        "text": "Its mission: swim upstream and grab a water sample, undetected."
+      },
+      {
+        "id": "s4",
+        "text": "But the water wasn't the secret. What was in it was."
+      },
+      {
+        "id": "s5",
+        "text": "CIA scientists tested it for things like nuclear runoff or biochemical agents."
+      },
+      {
+        "id": "s6",
+        "text": "Radio gear in its body, a motor in its tail, steered by a radio handset."
+      },
+      {
+        "id": "s7",
+        "text": "And Charlie had a partner. Charlene."
+      },
+      {
+        "id": "s8",
+        "text": "Source, the CIA museum. Would you suspect a fish? Follow for a new file every day."
+      }
+    ]
   }
 }
