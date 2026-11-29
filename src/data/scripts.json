@@ -852,5 +852,165 @@
         "text": "Source, the CIA museum. Would you suspect a fish? Follow for a new file every day."
       }
     ]
+  },
+  "fact-spike": {
+    "voice": "spy",
+    "lines": [
+      {
+        "id": "s1",
+        "text": "You can never be seen with your handler. So the CIA gave you this 20 centimeter graveyard spike. What goes inside?"
+      },
+      {
+        "id": "s2",
+        "text": "It's a real CIA spy tool. A dead drop spike."
+      },
+      {
+        "id": "s3",
+        "text": "One spy leaves material at a secret spot. Another picks it up later. They never meet."
+      },
+      {
+        "id": "s4",
+        "text": "But the spike wasn't the clever part. Where it hid was."
+      },
+      {
+        "id": "s5",
+        "text": "It was made to look like a cemetery spike, so it never drew unwanted attention."
+      },
+      {
+        "id": "s6",
+        "text": "Push it into the ground. It's hollow, and it could hold messages, documents or film."
+      },
+      {
+        "id": "s7",
+        "text": "No meeting. No contact. Just a spike in the grass."
+      },
+      {
+        "id": "s8",
+        "text": "Source, the CIA museum. Would you spot it? Follow for a new file every day."
+      }
+    ]
+  },
+  "ep7-receipt": {
+    "voice": "spy",
+    "lines": [
+      {
+        "id": "s1",
+        "text": "You have 3 seconds before 2 snipers fire, and the only clue that can save your life is a coffee receipt. Vega read it. Who did it name?"
+      },
+      {
+        "id": "s2",
+        "text": "They hit the floor. Every cup on the counter explodes."
+      },
+      {
+        "id": "s3",
+        "text": "B rips the last receipt out of the till. Three days ago, one order came in before Vega's."
+      },
+      {
+        "id": "s4",
+        "text": "But here is the problem. That customer never drank his coffee."
+      },
+      {
+        "id": "s5",
+        "text": "Grey coat. Window seat. He ordered first, so he could watch the swap."
+      },
+      {
+        "id": "s6",
+        "text": "The receipt has one letter on it. K. And two coffees."
+      },
+      {
+        "id": "s7",
+        "text": "Across the street, a man in a grey coat raises a cup. K. Her own handler."
+      },
+      {
+        "id": "s8",
+        "text": "Vega checks the chip. It is still transmitting, straight to him."
+      },
+      {
+        "id": "s9",
+        "text": "So she does the one thing he would never expect. She drowns it in coffee."
+      },
+      {
+        "id": "s10",
+        "text": "Signal lost. The red dots vanish. So does K."
+      },
+      {
+        "id": "s11",
+        "text": "Vega turns around. B is gone. On the counter, a fresh cup. See you soon. K."
+      },
+      {
+        "id": "s12",
+        "text": "Did B run, or did K take her? Comment your theory, and follow so you don't miss part 8."
+      }
+    ]
+  },
+  "fact-azorian": {
+    "voice": "spy",
+    "lines": [
+      {
+        "id": "s1",
+        "text": "You get one claw to lift a nuclear Soviet sub from 16,500 feet down, with Soviet ships watching. Fail, and it's lost for good. How?"
+      },
+      {
+        "id": "s2",
+        "text": "In 1968, Soviet sub K-129 sank, carrying nuclear missiles."
+      },
+      {
+        "id": "s3",
+        "text": "The CIA's cover story? Billionaire Howard Hughes was mining the sea floor."
+      },
+      {
+        "id": "s4",
+        "text": "In 1974, his ship lowered a giant claw, pipe by pipe, and grabbed the hull."
+      },
+      {
+        "id": "s5",
+        "text": "But halfway up, the sub broke apart, and part of it sank back down."
+      },
+      {
+        "id": "s6",
+        "text": "Then a burglary at a Hughes office blew the cover, and mission two was cancelled."
+      },
+      {
+        "id": "s7",
+        "text": "Source, the CIA museum. Genius, or waste?"
+      }
+    ]
+  },
+  "fact-coin": {
+    "voice": "spy",
+    "lines": [
+      {
+        "id": "s1",
+        "text": "You'd never look twice at this 4 centimeter coin. But the CIA hid secret film inside it. How?"
+      },
+      {
+        "id": "s2",
+        "text": "It looks like an Eisenhower silver dollar. Ordinary pocket change."
+      },
+      {
+        "id": "s3",
+        "text": "But it's a CIA concealment device. And it's hollow."
+      },
+      {
+        "id": "s4",
+        "text": "So what fits inside a coin just 3 millimeters thick?"
+      },
+      {
+        "id": "s5",
+        "text": "Secret messages. Or film. Hidden inside, so they could be sent secretly."
+      },
+      {
+        "id": "s6",
+        "text": "Because it looks like ordinary pocket change, it's almost undetectable."
+      },
+      {
+        "id": "s7",
+        "text": "Devices like this let CIA officers move messages without suspicion."
+      },
+      {
+        "id": "s8",
+        "text": "Source, the CIA museum. Would you check your change? Follow for a new file every day."
+      }
+    ]
   }
 }

@@ -8,6 +8,9 @@ import { FactPigeon, factPigeonScenes } from "./movies/FactPigeon";
 import { FactTiger, factTigerScenes } from "./movies/FactTiger";
 import { FactCorona, factCoronaScenes } from "./movies/FactCorona";
 import { FactCatfish, factCatfishScenes } from "./movies/FactCatfish";
+import { FactCoin, factCoinScenes } from "./movies/FactCoin";
+import { FactSpike, factSpikeScenes } from "./movies/FactSpike";
+import { FactAzorian, factAzorianScenes } from "./movies/FactAzorian";
 import { FPS, HEIGHT, WIDTH, movieLength } from "./lib/engine";
 import { SpyCoffee, spyCoffeeScenes } from "./movies/SpyCoffee";
 import { SpyDisarm, spyDisarmScenes } from "./movies/SpyDisarm";
@@ -18,6 +21,7 @@ import { Ep3Pen60, ep3Scenes } from "./movies/Ep3Pen60";
 import { Ep4DisarmPart2, ep4Scenes } from "./movies/Ep4DisarmPart2";
 import { Ep5Handler, ep5Scenes } from "./movies/Ep5Handler";
 import { Ep6Barista, ep6Scenes } from "./movies/Ep6Barista";
+import { Ep7Receipt, ep7Scenes } from "./movies/Ep7Receipt";
 import { KidsCookie, kidsCookieScenes } from "./movies/KidsCookie";
 import { KidsRocket, kidsRocketScenes } from "./movies/KidsRocket";
 
@@ -32,6 +36,9 @@ export const RemotionRoot: React.FC = () => {
         <Composition id="FactCorona" component={FactCorona} durationInFrames={movieLength("fact-corona", factCoronaScenes)} fps={FPS} width={WIDTH} height={HEIGHT} />
         <Composition id="FactTiger" component={FactTiger} durationInFrames={movieLength("fact-tiger", factTigerScenes)} fps={FPS} width={WIDTH} height={HEIGHT} />
         <Composition id="FactCatfish" component={FactCatfish} durationInFrames={movieLength("fact-catfish", factCatfishScenes)} fps={FPS} width={WIDTH} height={HEIGHT} />
+        <Composition id="FactCoin" component={FactCoin} durationInFrames={movieLength("fact-coin", factCoinScenes)} fps={FPS} width={WIDTH} height={HEIGHT} />
+        <Composition id="FactSpike" component={FactSpike} durationInFrames={movieLength("fact-spike", factSpikeScenes)} fps={FPS} width={WIDTH} height={HEIGHT} />
+        <Composition id="FactAzorian" component={FactAzorian} durationInFrames={movieLength("fact-azorian", factAzorianScenes)} fps={FPS} width={WIDTH} height={HEIGHT} />
       </Folder>
       <Folder name="Branding">
         <Still id="AvatarVega" component={Avatar} width={1080} height={1080} defaultProps={{ variant: "vega" as const }} />
@@ -113,6 +120,14 @@ export const RemotionRoot: React.FC = () => {
           id="Ep6Barista"
           component={Ep6Barista}
           durationInFrames={movieLength("ep6-barista", ep6Scenes)}
+          fps={FPS}
+          width={WIDTH}
+          height={HEIGHT}
+        />
+        <Composition
+          id="Ep7Receipt"
+          component={Ep7Receipt}
+          durationInFrames={movieLength("ep7-receipt", ep7Scenes)}
           fps={FPS}
           width={WIDTH}
           height={HEIGHT}
