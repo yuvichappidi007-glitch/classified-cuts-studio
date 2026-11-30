@@ -1012,5 +1012,161 @@
         "text": "Source, the CIA museum. Would you check your change? Follow for a new file every day."
       }
     ]
+  },
+  "ep8-locker": {
+    "voice": "spy",
+    "lines": [
+      {
+        "id": "s1",
+        "text": "You have 10 minutes to find a missing spy before your own handler does, and the only clue is hidden under a coffee sleeve. What does it say?"
+      },
+      {
+        "id": "s2",
+        "text": "The cup from K is still warm. Vega doesn't drink it. She tears the sleeve off."
+      },
+      {
+        "id": "s3",
+        "text": "Under the sleeve, written in coffee. Locker 8. Central Station."
+      },
+      {
+        "id": "s4",
+        "text": "But here is the problem. K didn't write that. B did."
+      },
+      {
+        "id": "s5",
+        "text": "Before the snipers fired, B slipped out the back, and hid it under his message, where only Vega would look."
+      },
+      {
+        "id": "s6",
+        "text": "So B wasn't taken. She ran. And she left Vega a trail."
+      },
+      {
+        "id": "s7",
+        "text": "Central Station. Vega has 6 minutes left."
+      },
+      {
+        "id": "s8",
+        "text": "Locker 8. The code is on the receipt. 0 8 1 4."
+      },
+      {
+        "id": "s9",
+        "text": "Inside, B's badge, and a file. Every agent K ever sold. That is what K wants."
+      },
+      {
+        "id": "s10",
+        "text": "Then a phone inside the locker starts ringing."
+      },
+      {
+        "id": "s11",
+        "text": "K's voice. Thank you, Vega. You found it for me. Every exit turns red."
+      },
+      {
+        "id": "s12",
+        "text": "Where is B, and who told K about locker 8? Comment your theory, and follow so you don't miss part 9."
+      }
+    ]
+  },
+  "fact-012-fakemovie": {
+    "voice": "spy",
+    "lines": [
+      {
+        "id": "s1",
+        "text": "You get 1 shot to fly 6 hidden Americans out of Tehran, but your only cover is a movie that never existed. How?"
+      },
+      {
+        "id": "s2",
+        "text": "1979. Militants seize the US Embassy in Tehran."
+      },
+      {
+        "id": "s3",
+        "text": "But 6 diplomats escape, and hide with Canadian Embassy officers."
+      },
+      {
+        "id": "s4",
+        "text": "The CIA's cover story? A fake Hollywood movie."
+      },
+      {
+        "id": "s5",
+        "text": "A fake studio. A fake sci-fi film called Argo. It even ran ads."
+      },
+      {
+        "id": "s6",
+        "text": "Canada gave them passports. The CIA sent disguises."
+      },
+      {
+        "id": "s7",
+        "text": "Early morning, 1980. The fake film crew walks through the airport, and flies to Zurich."
+      },
+      {
+        "id": "s8",
+        "text": "The CIA kept it secret until 1997. Source, the CIA museum."
+      }
+    ]
+  },
+  "fact-011-pipe": {
+    "voice": "spy",
+    "lines": [
+      {
+        "id": "s1",
+        "text": "You'd never look twice at this pipe. But one bite, and you'd hear a secret CIA radio message, with zero speakers. How?"
+      },
+      {
+        "id": "s2",
+        "text": "To everyone around you, it's just a man with a pipe."
+      },
+      {
+        "id": "s3",
+        "text": "But this pipe was modified. Hidden inside, a subminiature radio receiver."
+      },
+      {
+        "id": "s4",
+        "text": "So how do you hear a radio with no speaker?"
+      },
+      {
+        "id": "s5",
+        "text": "You bite down. The sound travels by bone conduction, from your jaw to your ear canal."
+      },
+      {
+        "id": "s6",
+        "text": "So you could listen to the signal, and nobody around you would notice."
+      },
+      {
+        "id": "s7",
+        "text": "Source, the CIA museum. Would you notice? Follow for a new file every day."
+      }
+    ]
+  },
+  "fact-013-greatseal": {
+    "voice": "spy",
+    "lines": [
+      {
+        "id": "s1",
+        "text": "You'd never suspect this gift from school children. But for 6 years it secretly listened to the US ambassador. How?"
+      },
+      {
+        "id": "s2",
+        "text": "In 1945, Soviet school children gave the US ambassador a carving of the Great Seal."
+      },
+      {
+        "id": "s3",
+        "text": "It hung in his office in Moscow until 1952, when the State Department found out it was bugged."
+      },
+      {
+        "id": "s4",
+        "text": "But the bug isn't the strange part. It was passive, and only switched on when the Soviets wanted."
+      },
+      {
+        "id": "s5",
+        "text": "From a van outside, they beamed radio waves into the office, and read the tiny movements of the hidden microphone."
+      },
+      {
+        "id": "s6",
+        "text": "Radio waves off? The bug was virtually impossible to detect."
+      },
+      {
+        "id": "s7",
+        "text": "Source, the NSA's National Cryptologic Museum. Would you have spotted it?"
+      }
+    ]
   }
 }
