@@ -1168,5 +1168,165 @@
         "text": "Source, the NSA's National Cryptologic Museum. Would you have spotted it?"
       }
     ]
+  },
+  "ep9-platform8": {
+    "voice": "spy",
+    "lines": [
+      {
+        "id": "s1",
+        "text": "You have 30 seconds, 4 snipers on you, and the only file that can expose your handler. One wrong door and you die. Which way do you run?"
+      },
+      {
+        "id": "s2",
+        "text": "Vega doesn't run for a door. She pulls the fire alarm."
+      },
+      {
+        "id": "s3",
+        "text": "Sprinklers. Hundreds of commuters flood the hall. The red dots lose her in the crowd."
+      },
+      {
+        "id": "s4",
+        "text": "But the alarm wasn't the escape. It was a signal."
+      },
+      {
+        "id": "s5",
+        "text": "Platform 8. A train door opens early. Someone is holding it."
+      },
+      {
+        "id": "s6",
+        "text": "It's B. She pulls Vega in. The doors slam shut."
+      },
+      {
+        "id": "s7",
+        "text": "The snipers reach the platform. Too late."
+      },
+      {
+        "id": "s8",
+        "text": "Vega holds up B's badge from the locker, and turns it over."
+      },
+      {
+        "id": "s9",
+        "text": "Recruited by K. B was his agent first. She turned when she read the ledger."
+      },
+      {
+        "id": "s10",
+        "text": "Vega opens it. Name after name. Every one stamped sold."
+      },
+      {
+        "id": "s11",
+        "text": "The last page has her own name. Vega. Sold. Payment due tonight."
+      },
+      {
+        "id": "s12",
+        "text": "So who bought Vega? Comment your theory, and follow so you don't miss part 10."
+      }
+    ]
+  },
+  "fact-014-matchbox": {
+    "voice": "spy",
+    "lines": [
+      {
+        "id": "s1",
+        "text": "You'd never look twice at this 6 centimeter matchbox. But behind enemy lines in World War 2, it was a secret spy camera. How?"
+      },
+      {
+        "id": "s2",
+        "text": "Kodak built it for the OSS, America's first intelligence agency, in the shape of a matchbox."
+      },
+      {
+        "id": "s3",
+        "text": "And its disguise could change. Just add a matchbox label from the country where it would be used."
+      },
+      {
+        "id": "s4",
+        "text": "But how do you work a camera you can't even look at?"
+      },
+      {
+        "id": "s5",
+        "text": "By feel. Few settings, rugged controls, and 16 millimeter film."
+      },
+      {
+        "id": "s6",
+        "text": "Resistance fighters carried it behind the lines, to photograph targets and for propaganda."
+      },
+      {
+        "id": "s7",
+        "text": "Source, the CIA museum. Would you spot it? Follow for a new file every day."
+      }
+    ]
+  },
+  "fact-016-enigma": {
+    "voice": "spy",
+    "lines": [
+      {
+        "id": "s1",
+        "text": "You'd never crack this machine. The Germans believed nobody could. But in 1932, 3 Polish mathematicians did. How?"
+      },
+      {
+        "id": "s2",
+        "text": "The machine was Enigma, the German cipher machine."
+      },
+      {
+        "id": "s3",
+        "text": "In December 1932, three Polish mathematicians went to work."
+      },
+      {
+        "id": "s4",
+        "text": "With math and months of hard work, they cracked its wiring, its stepping and its setup."
+      },
+      {
+        "id": "s5",
+        "text": "But that wasn't enough. Enigma had a new key setup every single day."
+      },
+      {
+        "id": "s6",
+        "text": "So they designed their own machine, the Bomba, to find each day's key fast."
+      },
+      {
+        "id": "s7",
+        "text": "Because of their work, the Allies read Enigma messages through much of World War Two."
+      },
+      {
+        "id": "s8",
+        "text": "Source, the NSA's National Cryptologic Museum. Would you have cracked it?"
+      }
+    ]
+  },
+  "fact-015-limpinglady": {
+    "voice": "spy",
+    "lines": [
+      {
+        "id": "s1",
+        "text": "You'd never suspect this woman with 1 artificial leg. But the Gestapo desperately wanted her caught. Why?"
+      },
+      {
+        "id": "s2",
+        "text": "Virginia Hall lost a leg in a hunting accident, and the foreign service rejected her."
+      },
+      {
+        "id": "s3",
+        "text": "So in World War Two, she went into France, undercover as a journalist."
+      },
+      {
+        "id": "s4",
+        "text": "She built spy networks and helped downed pilots escape, until she was one of France's most wanted."
+      },
+      {
+        "id": "s5",
+        "text": "She hiked over the Pyrenees into Spain. But she didn't stay safe."
+      },
+      {
+        "id": "s6",
+        "text": "She went back in, disguised as an old woman."
+      },
+      {
+        "id": "s7",
+        "text": "1,500 resistance fighters fought under her. Her reward? The Distinguished Service Cross."
+      },
+      {
+        "id": "s8",
+        "text": "Her artificial leg's name? Cuthbert. Source, the CIA."
+      }
+    ]
   }
 }
