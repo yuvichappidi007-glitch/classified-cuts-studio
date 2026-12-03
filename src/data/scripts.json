@@ -1,1332 +1,1459 @@
 {
-  "spy-coffee": {
-    "voice": "spy",
-    "lines": [
-      {
-        "id": "s1",
-        "text": "This coffee is worth forty million dollars."
-      },
-      {
-        "id": "s2",
-        "text": "Agent Vega has one job. Swap the cup, before the courier takes a sip."
-      },
-      {
-        "id": "s3",
-        "text": "Hidden in the lid, a microchip with the name of every agent alive."
-      },
-      {
-        "id": "s4",
-        "text": "Three. Two. Swap."
-      },
-      {
-        "id": "s5",
-        "text": "A clean escape. Except, the chip is gone."
-      },
-      {
-        "id": "s6",
-        "text": "Because the barista ordered first."
-      },
-      {
-        "id": "s7",
-        "text": "Your coffee is ready, Agent. Who is the real spy? Tell me below."
-      }
-    ]
-  },
-  "spy-disarm": {
-    "voice": "spy",
-    "lines": [
-      {
-        "id": "s1",
-        "text": "You have thirty seconds. So does this video."
-      },
-      {
-        "id": "s2",
-        "text": "Three wires. One stops the bomb. The other two, don't."
-      },
-      {
-        "id": "s3",
-        "text": "Yellow was a trap. Now the clock runs twice as fast."
-      },
-      {
-        "id": "s4",
-        "text": "The X ray shows red and blue. Both live. The manual? Torn in half."
-      },
-      {
-        "id": "s5",
-        "text": "No more time. I'm cutting the"
-      },
-      {
-        "id": "s6",
-        "text": "Which wire would you cut? Red, or blue?"
-      },
-      {
-        "id": "s7",
-        "text": "Comment now. Wrong answers restart the clock."
-      }
-    ]
-  },
-  "spy-pen": {
-    "voice": "spy",
-    "lines": [
-      {
-        "id": "s1",
-        "text": "This pen saved the world. Five times. In one night."
-      },
-      {
-        "id": "s2",
-        "text": "Click one. Grappling hook."
-      },
-      {
-        "id": "s3",
-        "text": "Click two. Smoke screen."
-      },
-      {
-        "id": "s4",
-        "text": "Click three. Laser cutter."
-      },
-      {
-        "id": "s5",
-        "text": "Click four. Hologram decoy."
-      },
-      {
-        "id": "s6",
-        "text": "Click five. It writes. She signs the guard's notebook. Better luck next time."
-      },
-      {
-        "id": "s7",
-        "text": "What does click six do? Comment your guess."
-      }
-    ]
-  },
-  "kids-banana": {
-    "voice": "kids",
-    "lines": [
-      {
-        "id": "s1",
-        "text": "Uh oh! A banana peel!"
-      },
-      {
-        "id": "s2",
-        "text": "Grandpa Gus is not falling for that. Not today, banana!"
-      },
-      {
-        "id": "s3",
-        "text": "Hup! Hup! Hooray! He jumps them all!"
-      },
-      {
-        "id": "s4",
-        "text": "But wait. A skateboard? Whoaaa!"
-      },
-      {
-        "id": "s5",
-        "text": "Bonk! Bonk! Bonk! Everybody slips except Grandpa!"
-      },
-      {
-        "id": "s6",
-        "text": "Grandpa wins! Time for a banana snack."
-      },
-      {
-        "id": "s7",
-        "text": "Uh oh. Who slips next? Tell us in the comments!"
-      }
-    ]
-  },
-  "kids-cookie": {
-    "voice": "kids",
-    "lines": [
-      {
-        "id": "s1",
-        "text": "One last cookie. One very hungry cat."
-      },
-      {
-        "id": "s2",
-        "text": "Plan A. Jump! Splat!"
-      },
-      {
-        "id": "s3",
-        "text": "Plan B. A super tall pillow tower! Wobble, wobble!"
-      },
-      {
-        "id": "s4",
-        "text": "Plan C. Balloons! Up, up, up! Pop!"
-      },
-      {
-        "id": "s5",
-        "text": "Plan D. The mega spoon catapult! Boing!"
-      },
-      {
-        "id": "s6",
-        "text": "Yes! The lid is open! But Mousey got there first!"
-      },
-      {
-        "id": "s7",
-        "text": "Who should get the cookie? Cat, or mouse?"
-      }
-    ]
-  },
-  "kids-rocket": {
-    "voice": "kids",
-    "lines": [
-      {
-        "id": "s1",
-        "text": "Three, two, one, burp!"
-      },
-      {
-        "id": "s2",
-        "text": "Meet Milo. His cardboard rocket runs on burps!"
-      },
-      {
-        "id": "s3",
-        "text": "One sip, one tiny burp. Nothing happens."
-      },
-      {
-        "id": "s4",
-        "text": "Bigger sip! Bigger burp! The rocket hops!"
-      },
-      {
-        "id": "s5",
-        "text": "Uh oh. Buddy found the soda."
-      },
-      {
-        "id": "s6",
-        "text": "Mega burp! Buddy, no!"
-      },
-      {
-        "id": "s7",
-        "text": "Buddy is going to the moon! Where will he land? Comment below!"
-      }
-    ]
-  },
-  "ep2-disarm60": {
-    "voice": "spy",
-    "lines": [
-      {
-        "id": "s1",
-        "text": "You have 60 seconds before you lose everything, and almost nobody picks the right wire. Which one would you cut?"
-      },
-      {
-        "id": "s2",
-        "text": "Agent Vega found it under the stage of the city opera. The curtain rises in one minute."
-      },
-      {
-        "id": "s3",
-        "text": "Three wires. Red. Blue. Yellow. One of them stops it. The other two make it worse."
-      },
-      {
-        "id": "s4",
-        "text": "Her tech whispers in her earpiece. Cut the yellow. Now."
-      },
-      {
-        "id": "s5",
-        "text": "Yellow was a trap. The clock just started running twice as fast."
-      },
-      {
-        "id": "s6",
-        "text": "Because the voice in her earpiece was never her tech. Someone wanted her to fail."
-      },
-      {
-        "id": "s7",
-        "text": "The X ray shows it. Red is live. Blue is live. Only one of them is real."
-      },
-      {
-        "id": "s8",
-        "text": "The manual has the answer. Always cut the. And the rest of the page is gone."
-      },
-      {
-        "id": "s9",
-        "text": "Five seconds. No more time. She cuts the"
-      },
-      {
-        "id": "s10",
-        "text": "Which wire would you have cut? Red, or blue?"
-      },
-      {
-        "id": "s11",
-        "text": "Comment your answer. Part two shows who was right."
-      }
-    ]
-  },
-  "ep3-pen60": {
-    "voice": "spy",
-    "lines": [
-      {
-        "id": "s1",
-        "text": "You have walked past this 2 dollar pen a hundred times, but nobody knows why 9 guards failed to stop it."
-      },
-      {
-        "id": "s2",
-        "text": "Agent Vega had one night to steal one file from the tallest tower in the city. Her only gear? This pen."
-      },
-      {
-        "id": "s3",
-        "text": "Click one. A grappling line. Forty floors, in four seconds."
-      },
-      {
-        "id": "s4",
-        "text": "Guards on the roof. Click two. Smoke."
-      },
-      {
-        "id": "s5",
-        "text": "Inside, a laser grid. Click three. A cutter, hot enough to slice the beams."
-      },
-      {
-        "id": "s6",
-        "text": "Click four. A hologram of Vega stands perfectly still, while the real one walks away."
-      },
-      {
-        "id": "s7",
-        "text": "She has the file. But the last guard is blocking the only exit."
-      },
-      {
-        "id": "s8",
-        "text": "Nine guards down. One to go. Click five."
-      },
-      {
-        "id": "s9",
-        "text": "It writes. She signs his logbook. Better luck next time."
-      },
-      {
-        "id": "s10",
-        "text": "By the time he looks up, she is gone."
-      },
-      {
-        "id": "s11",
-        "text": "So what does click six do? Comment your guess."
-      }
-    ]
-  },
-  "fact-cat": {
-    "voice": "spy",
-    "lines": [
-      {
-        "id": "s1",
-        "text": "You have been told the CIA spy cat died. Almost nobody knows why that story was never true."
-      },
-      {
-        "id": "s2",
-        "text": "In 1964, CIA scientists hid a microphone in a cat's ear, and a tiny radio transmitter under its fur."
-      },
-      {
-        "id": "s3",
-        "text": "The plan. Let the cat stroll up to secret conversations on park benches, and listen in."
-      },
-      {
-        "id": "s4",
-        "text": "The technology worked. The cat did not. It went wherever it wanted. Like every cat, ever."
-      },
-      {
-        "id": "s5",
-        "text": "The program ended in 1967, and never ran a real mission. The famous taxi story? The CIA says a former official admitted it was a joke."
-      },
-      {
-        "id": "s6",
-        "text": "Source, the CIA's own website. Would you trust a cat with a secret? Follow for a new declassified file every day."
-      }
-    ]
-  },
-  "fact-dragonfly": {
-    "voice": "spy",
-    "lines": [
-      {
-        "id": "s1",
-        "text": "You would swat this 1970s CIA spy dragonfly in a second, but why did a 5 mile breeze make it fail?"
-      },
-      {
-        "id": "s2",
-        "text": "They called it the Insectothopter. A tiny listening device, disguised as a dragonfly."
-      },
-      {
-        "id": "s3",
-        "text": "The first choice was a bumblebee. But bees fly in crazy zigzags, and people swat at them."
-      },
-      {
-        "id": "s4",
-        "text": "The dragonfly had a tiny engine to flap its wings, and it was steered by a laser beam. It could fly 200 meters in 60 seconds."
-      },
-      {
-        "id": "s5",
-        "text": "The catch? Any crosswind over five miles an hour blew it off course. It never became operational."
-      },
-      {
-        "id": "s6",
-        "text": "Source, the CIA's own website. What animal would you turn into a spy? Follow for a new declassified file every day."
-      }
-    ]
-  },
-  "fact-rat": {
-    "voice": "spy",
-    "lines": [
-      {
-        "id": "s1",
-        "text": "You would never pick up a dead rat, which is why Cold War spies risked their secrets inside them. But how did they stop cats?"
-      },
-      {
-        "id": "s2",
-        "text": "A dead drop lets a spy leave a message for someone, without ever meeting them."
-      },
-      {
-        "id": "s3",
-        "text": "The trick is to hide it inside something so disgusting, nobody would ever touch it."
-      },
-      {
-        "id": "s4",
-        "text": "So the rat was hollowed out, the message sealed inside, then sewn back up and left at a secret spot."
-      },
-      {
-        "id": "s5",
-        "text": "One problem. Hungry cats. So officers doused the rats in a smell that cats hate."
-      },
-      {
-        "id": "s6",
-        "text": "Source, the CIA's own website. Gross, or genius? Follow for a new declassified file every day."
-      }
-    ]
-  },
-  "ep4-disarm-p2": {
-    "voice": "spy",
-    "lines": [
-      {
-        "id": "s1",
-        "text": "If you cut red, you lost the opera. If you cut blue, you lost too. Here is why almost nobody survives this bomb."
-      },
-      {
-        "id": "s2",
-        "text": "Rewind. One second on the clock. Look closer at the X ray."
-      },
-      {
-        "id": "s3",
-        "text": "The red wire runs to the timer. But the blue wire runs somewhere else. To a tiny radio receiver."
-      },
-      {
-        "id": "s4",
-        "text": "That receiver is listening for a signal. From the same fake voice that was in her earpiece."
-      },
-      {
-        "id": "s5",
-        "text": "Cut red, and the timer stops, but he can still set it off by radio. Cut blue, and he loses control, but the clock keeps running."
-      },
-      {
-        "id": "s6",
-        "text": "So Vega cuts both. Blue first, to cut him off. Then red, with less than a second left."
-      },
-      {
-        "id": "s7",
-        "text": "Zero. The curtain rises. Nobody in the audience ever knew."
-      },
-      {
-        "id": "s8",
-        "text": "Then the voice in her earpiece speaks, one last time. Nice work, Agent Vega. Now check your coffee."
-      },
-      {
-        "id": "s9",
-        "text": "Who is behind the voice? Comment your theory. The next file opens soon."
-      }
-    ]
-  },
-  "fact-pigeon": {
-    "voice": "spy",
-    "lines": [
-      {
-        "id": "s1",
-        "text": "You have never looked twice at a pigeon, but why did the CIA risk a spy camera on one during the Cold War?"
-      },
-      {
-        "id": "s2",
-        "text": "The CIA's Office of Research and Development built a camera so tiny and light, a pigeon could carry it."
-      },
-      {
-        "id": "s3",
-        "text": "It was strapped to the bird's chest, with a little harness."
-      },
-      {
-        "id": "s4",
-        "text": "The pigeon was released over a secret area in a foreign country. The camera snapped pictures, as the bird flew back home."
-      },
-      {
-        "id": "s5",
-        "text": "Why a pigeon? Because they are everywhere. Who would ever think a pigeon was a spy?"
-      },
-      {
-        "id": "s6",
-        "text": "Source, the CIA's own website. What animal would you trust with a spy camera? Follow for a new declassified file every day."
-      }
-    ]
-  },
-  "fact-tiger": {
-    "voice": "spy",
-    "lines": [
-      {
-        "id": "s1",
-        "text": "This 10 centimeter spy sensor could feel you walking 300 meters away, but you would never touch it. Why?"
-      },
-      {
-        "id": "s2",
-        "text": "During the Vietnam War, CIA scientists needed to watch who was moving through the jungle."
-      },
-      {
-        "id": "s3",
-        "text": "So they disguised a sensor as something nobody wants to touch. Tiger droppings."
-      },
-      {
-        "id": "s4",
-        "text": "It felt and counted the vibrations of passing people, vehicles and animals, up to 300 meters away."
-      },
-      {
-        "id": "s5",
-        "text": "Just 10 point 3 centimeters long, with tiny power cells and a built in antenna, it sent its data out in coded pulses."
-      },
-      {
-        "id": "s6",
-        "text": "Source, the CIA's own website. Gross, or genius? Follow for a new declassified file every day."
-      }
-    ]
-  },
-  "ep2-disarm60-de": {
-    "voice": "spy-de",
-    "lines": [
-      {
-        "id": "s1",
-        "text": "Du hast 60 Sekunden, bevor du alles verlierst, und fast niemand wählt den richtigen Draht. Welchen würdest du durchschneiden?"
-      },
-      {
-        "id": "s2",
-        "text": "Agent Vega hat sie unter der Bühne der Stadtoper gefunden. In einer Minute hebt sich der Vorhang."
-      },
-      {
-        "id": "s3",
-        "text": "Drei Drähte. Rot. Blau. Gelb. Einer stoppt die Bombe. Die anderen beiden machen alles schlimmer."
-      },
-      {
-        "id": "s4",
-        "text": "Ihr Techniker flüstert in ihr Headset. Schneide den gelben. Jetzt."
-      },
-      {
-        "id": "s5",
-        "text": "Gelb war eine Falle. Die Uhr läuft jetzt doppelt so schnell."
-      },
-      {
-        "id": "s6",
-        "text": "Denn die Stimme im Headset war nie ihr Techniker. Jemand wollte, dass sie scheitert."
-      },
-      {
-        "id": "s7",
-        "text": "Das Röntgenbild zeigt es. Rot ist scharf. Blau ist scharf. Nur einer davon ist echt."
-      },
-      {
-        "id": "s8",
-        "text": "Das Handbuch hat die Antwort. Schneide immer den. Und der Rest der Seite fehlt."
-      },
-      {
-        "id": "s9",
-        "text": "Fünf Sekunden. Keine Zeit mehr. Sie schneidet den"
-      },
-      {
-        "id": "s10",
-        "text": "Welchen Draht hättest du geschnitten? Rot, oder blau?"
-      },
-      {
-        "id": "s11",
-        "text": "Schreib deine Antwort in die Kommentare. Teil zwei zeigt, wer recht hatte."
-      }
-    ]
-  },
-  "ep2-disarm60-es": {
-    "voice": "spy-es",
-    "lines": [
-      {
-        "id": "s1",
-        "text": "Tienes 60 segundos antes de perderlo todo, y casi nadie elige el cable correcto. ¿Cuál cortarías?"
-      },
-      {
-        "id": "s2",
-        "text": "La agente Vega la encontró bajo el escenario de la ópera de la ciudad. El telón se levanta en un minuto."
-      },
-      {
-        "id": "s3",
-        "text": "Tres cables. Rojo. Azul. Amarillo. Uno detiene la bomba. Los otros dos lo empeoran todo."
-      },
-      {
-        "id": "s4",
-        "text": "Su técnico le susurra por el auricular. Corta el amarillo. Ya."
-      },
-      {
-        "id": "s5",
-        "text": "El amarillo era una trampa. El reloj ahora corre el doble de rápido."
-      },
-      {
-        "id": "s6",
-        "text": "Porque la voz del auricular nunca fue su técnico. Alguien quería que fallara."
-      },
-      {
-        "id": "s7",
-        "text": "La radiografía lo muestra. El rojo está activo. El azul está activo. Solo uno es real."
-      },
-      {
-        "id": "s8",
-        "text": "El manual tiene la respuesta. Corta siempre el. Y el resto de la página no está."
-      },
-      {
-        "id": "s9",
-        "text": "Cinco segundos. No hay tiempo. Ella corta el"
-      },
-      {
-        "id": "s10",
-        "text": "¿Qué cable habrías cortado tú? ¿Rojo, o azul?"
-      },
-      {
-        "id": "s11",
-        "text": "Comenta tu respuesta. La segunda parte revela quién tenía razón."
-      }
-    ]
-  },
-  "ep3-pen60-de": {
-    "voice": "spy-de",
-    "lines": [
-      {
-        "id": "s1",
-        "text": "Du bist schon hundertmal an diesem Zwei-Dollar-Stift vorbeigelaufen, aber niemand weiß, warum neun Wachen ihn nicht stoppen konnten."
-      },
-      {
-        "id": "s2",
-        "text": "Agent Vega hatte eine Nacht, um eine einzige Akte aus dem höchsten Turm der Stadt zu stehlen. Ihre einzige Ausrüstung? Dieser Stift."
-      },
-      {
-        "id": "s3",
-        "text": "Klick eins. Ein Enterhaken. Vierzig Stockwerke, in vier Sekunden."
-      },
-      {
-        "id": "s4",
-        "text": "Wachen auf dem Dach. Klick zwei. Rauch."
-      },
-      {
-        "id": "s5",
-        "text": "Drinnen ein Lasergitter. Klick drei. Ein Schneider, heiß genug, um die Strahlen zu durchtrennen."
-      },
-      {
-        "id": "s6",
-        "text": "Klick vier. Ein Hologramm von Vega steht völlig still, während die echte einfach davongeht."
-      },
-      {
-        "id": "s7",
-        "text": "Sie hat die Akte. Aber die letzte Wache blockiert den einzigen Ausgang."
-      },
-      {
-        "id": "s8",
-        "text": "Neun Wachen erledigt. Eine noch. Klick fünf."
-      },
-      {
-        "id": "s9",
-        "text": "Er schreibt. Sie unterschreibt in seinem Logbuch. Viel Glück beim nächsten Mal."
-      },
-      {
-        "id": "s10",
-        "text": "Als er aufblickt, ist sie verschwunden."
-      },
-      {
-        "id": "s11",
-        "text": "Also, was macht Klick sechs? Schreib deinen Tipp in die Kommentare."
-      }
-    ]
-  },
-  "ep3-pen60-es": {
-    "voice": "spy-es",
-    "lines": [
-      {
-        "id": "s1",
-        "text": "Has pasado junto a este bolígrafo de dos dólares cien veces, pero nadie sabe por qué nueve guardias no pudieron detenerlo."
-      },
-      {
-        "id": "s2",
-        "text": "La agente Vega tenía una noche para robar un solo archivo de la torre más alta de la ciudad. ¿Su único equipo? Este bolígrafo."
-      },
-      {
-        "id": "s3",
-        "text": "Clic uno. Un gancho. Cuarenta pisos, en cuatro segundos."
-      },
-      {
-        "id": "s4",
-        "text": "Guardias en la azotea. Clic dos. Humo."
-      },
-      {
-        "id": "s5",
-        "text": "Adentro, una red de láseres. Clic tres. Un cortador tan caliente que corta los rayos."
-      },
-      {
-        "id": "s6",
-        "text": "Clic cuatro. Un holograma de Vega se queda quieto, mientras la verdadera se aleja."
-      },
-      {
-        "id": "s7",
-        "text": "Tiene el archivo. Pero el último guardia bloquea la única salida."
-      },
-      {
-        "id": "s8",
-        "text": "Nueve guardias fuera. Queda uno. Clic cinco."
-      },
-      {
-        "id": "s9",
-        "text": "Escribe. Ella firma en su libreta. Mejor suerte la próxima vez."
-      },
-      {
-        "id": "s10",
-        "text": "Cuando él levanta la vista, ella ya no está."
-      },
-      {
-        "id": "s11",
-        "text": "Entonces, ¿qué hace el clic seis? Comenta tu respuesta."
-      }
-    ]
-  },
-  "ep5-handler": {
-    "voice": "spy",
-    "lines": [
-      {
-        "id": "s1",
-        "text": "You would never check under a coffee lid, but Vega did, and the chip she lost 3 days ago was still sending every move. Why?"
-      },
-      {
-        "id": "s2",
-        "text": "Under the lid. A microchip. The same one the barista stole."
-      },
-      {
-        "id": "s3",
-        "text": "And it is still transmitting. Every step she took, someone was listening."
-      },
-      {
-        "id": "s4",
-        "text": "But that is not the real problem. The signal leads back here. Café Noir."
-      },
-      {
-        "id": "s5",
-        "text": "Three people were inside. One of them is the voice."
-      },
-      {
-        "id": "s6",
-        "text": "The courier? Fast asleep."
-      },
-      {
-        "id": "s7",
-        "text": "The barista? Gone. Apron still swinging."
-      },
-      {
-        "id": "s8",
-        "text": "Which leaves the one person Vega never suspected."
-      },
-      {
-        "id": "s9",
-        "text": "Her own handler. The man who gives her every mission."
-      },
-      {
-        "id": "s10",
-        "text": "Good morning, Agent Vega, he says. Enjoy the coffee?"
-      },
-      {
-        "id": "s11",
-        "text": "She crushes the chip. Now he cannot hear her. But she cannot hear him either."
-      },
-      {
-        "id": "s12",
-        "text": "Can Vega trust anyone now? Comment who you think is next."
-      }
-    ]
-  },
-  "ep6-barista": {
-    "voice": "spy",
-    "lines": [
-      {
-        "id": "s1",
-        "text": "You would never drink a coffee left for you on a rooftop, but Vega did, because 3 words on the cup could save her life. Why?"
-      },
-      {
-        "id": "s2",
-        "text": "Nobody followed her up here. But the cup is still warm."
-      },
-      {
-        "id": "s3",
-        "text": "Her handler just burned her. And on the sleeve, three words. Trust me. B."
-      },
-      {
-        "id": "s4",
-        "text": "But here is the twist. B is the barista. The thief who stole her chip."
-      },
-      {
-        "id": "s5",
-        "text": "Three days ago, she swapped the cups right under Vega's nose."
-      },
-      {
-        "id": "s6",
-        "text": "Midnight. Café Noir. Chairs up. Lights off."
-      },
-      {
-        "id": "s7",
-        "text": "The barista steps out from the dark, hands up. No weapon."
-      },
-      {
-        "id": "s8",
-        "text": "Then she flips her apron. A badge. Internal Affairs."
-      },
-      {
-        "id": "s9",
-        "text": "She was never stealing the chip. She was planting it, to catch the handler."
-      },
-      {
-        "id": "s10",
-        "text": "Then two red dots slide across the window."
-      },
-      {
-        "id": "s11",
-        "text": "He found them both. The barista whispers one word. Run."
-      },
-      {
-        "id": "s12",
-        "text": "So who is really on Vega's side? Comment barista or handler, and follow so you don't miss part 7."
-      }
-    ]
-  },
-  "fact-corona": {
-    "voice": "spy",
-    "lines": [
-      {
-        "id": "s1",
-        "text": "Your plane gets one shot to catch spy film falling from space. Miss, and you fail. But how?"
-      },
-      {
-        "id": "s2",
-        "text": "This was CORONA, a secret CIA satellite the public knew as a science program."
-      },
-      {
-        "id": "s3",
-        "text": "From orbit it photographed the Soviet Union, then dropped its film in a capsule on a parachute."
-      },
-      {
-        "id": "s4",
-        "text": "Over the Pacific, a plane with a trapeze hook snagged the parachute and reeled it in."
-      },
-      {
-        "id": "s5",
-        "text": "But the first 13 missions failed to bring back a single usable image."
-      },
-      {
-        "id": "s6",
-        "text": "Then, in August 1960, mission 14 worked. One mission beat all earlier U-2 spy flights combined."
-      },
-      {
-        "id": "s7",
-        "text": "Source, the CIA museum. Could you make that catch?"
-      }
-    ]
-  },
-  "fact-catfish": {
-    "voice": "spy",
-    "lines": [
-      {
-        "id": "s1",
-        "text": "You'd never look twice at this 61 centimeter catfish. But the CIA built it to spy. What was it after?"
-      },
-      {
-        "id": "s2",
-        "text": "Meet Charlie. A robot fish the CIA built in the 1990s."
-      },
-      {
-        "id": "s3",
-        "text": "Its mission: swim upstream and grab a water sample, undetected."
-      },
-      {
-        "id": "s4",
-        "text": "But the water wasn't the secret. What was in it was."
-      },
-      {
-        "id": "s5",
-        "text": "CIA scientists tested it for things like nuclear runoff or biochemical agents."
-      },
-      {
-        "id": "s6",
-        "text": "Radio gear in its body, a motor in its tail, steered by a radio handset."
-      },
-      {
-        "id": "s7",
-        "text": "And Charlie had a partner. Charlene."
-      },
-      {
-        "id": "s8",
-        "text": "Source, the CIA museum. Would you suspect a fish? Follow for a new file every day."
-      }
-    ]
-  },
-  "fact-spike": {
-    "voice": "spy",
-    "lines": [
-      {
-        "id": "s1",
-        "text": "You can never be seen with your handler. So the CIA gave you this 20 centimeter graveyard spike. What goes inside?"
-      },
-      {
-        "id": "s2",
-        "text": "It's a real CIA spy tool. A dead drop spike."
-      },
-      {
-        "id": "s3",
-        "text": "One spy leaves material at a secret spot. Another picks it up later. They never meet."
-      },
-      {
-        "id": "s4",
-        "text": "But the spike wasn't the clever part. Where it hid was."
-      },
-      {
-        "id": "s5",
-        "text": "It was made to look like a cemetery spike, so it never drew unwanted attention."
-      },
-      {
-        "id": "s6",
-        "text": "Push it into the ground. It's hollow, and it could hold messages, documents or film."
-      },
-      {
-        "id": "s7",
-        "text": "No meeting. No contact. Just a spike in the grass."
-      },
-      {
-        "id": "s8",
-        "text": "Source, the CIA museum. Would you spot it? Follow for a new file every day."
-      }
-    ]
-  },
-  "ep7-receipt": {
-    "voice": "spy",
-    "lines": [
-      {
-        "id": "s1",
-        "text": "You have 3 seconds before 2 snipers fire, and the only clue that can save your life is a coffee receipt. Vega read it. Who did it name?"
-      },
-      {
-        "id": "s2",
-        "text": "They hit the floor. Every cup on the counter explodes."
-      },
-      {
-        "id": "s3",
-        "text": "B rips the last receipt out of the till. Three days ago, one order came in before Vega's."
-      },
-      {
-        "id": "s4",
-        "text": "But here is the problem. That customer never drank his coffee."
-      },
-      {
-        "id": "s5",
-        "text": "Grey coat. Window seat. He ordered first, so he could watch the swap."
-      },
-      {
-        "id": "s6",
-        "text": "The receipt has one letter on it. K. And two coffees."
-      },
-      {
-        "id": "s7",
-        "text": "Across the street, a man in a grey coat raises a cup. K. Her own handler."
-      },
-      {
-        "id": "s8",
-        "text": "Vega checks the chip. It is still transmitting, straight to him."
-      },
-      {
-        "id": "s9",
-        "text": "So she does the one thing he would never expect. She drowns it in coffee."
-      },
-      {
-        "id": "s10",
-        "text": "Signal lost. The red dots vanish. So does K."
-      },
-      {
-        "id": "s11",
-        "text": "Vega turns around. B is gone. On the counter, a fresh cup. See you soon. K."
-      },
-      {
-        "id": "s12",
-        "text": "Did B run, or did K take her? Comment your theory, and follow so you don't miss part 8."
-      }
-    ]
-  },
-  "fact-azorian": {
-    "voice": "spy",
-    "lines": [
-      {
-        "id": "s1",
-        "text": "You get one claw to lift a nuclear Soviet sub from 16,500 feet down, with Soviet ships watching. Fail, and it's lost for good. How?"
-      },
-      {
-        "id": "s2",
-        "text": "In 1968, Soviet sub K-129 sank, carrying nuclear missiles."
-      },
-      {
-        "id": "s3",
-        "text": "The CIA's cover story? Billionaire Howard Hughes was mining the sea floor."
-      },
-      {
-        "id": "s4",
-        "text": "In 1974, his ship lowered a giant claw, pipe by pipe, and grabbed the hull."
-      },
-      {
-        "id": "s5",
-        "text": "But halfway up, the sub broke apart, and part of it sank back down."
-      },
-      {
-        "id": "s6",
-        "text": "Then a burglary at a Hughes office blew the cover, and mission two was cancelled."
-      },
-      {
-        "id": "s7",
-        "text": "Source, the CIA museum. Genius, or waste?"
-      }
-    ]
-  },
-  "fact-coin": {
-    "voice": "spy",
-    "lines": [
-      {
-        "id": "s1",
-        "text": "You'd never look twice at this 4 centimeter coin. But the CIA hid secret film inside it. How?"
-      },
-      {
-        "id": "s2",
-        "text": "It looks like an Eisenhower silver dollar. Ordinary pocket change."
-      },
-      {
-        "id": "s3",
-        "text": "But it's a CIA concealment device. And it's hollow."
-      },
-      {
-        "id": "s4",
-        "text": "So what fits inside a coin just 3 millimeters thick?"
-      },
-      {
-        "id": "s5",
-        "text": "Secret messages. Or film. Hidden inside, so they could be sent secretly."
-      },
-      {
-        "id": "s6",
-        "text": "Because it looks like ordinary pocket change, it's almost undetectable."
-      },
-      {
-        "id": "s7",
-        "text": "Devices like this let CIA officers move messages without suspicion."
-      },
-      {
-        "id": "s8",
-        "text": "Source, the CIA museum. Would you check your change? Follow for a new file every day."
-      }
-    ]
-  },
-  "ep8-locker": {
-    "voice": "spy",
-    "lines": [
-      {
-        "id": "s1",
-        "text": "You have 10 minutes to find a missing spy before your own handler does, and the only clue is hidden under a coffee sleeve. What does it say?"
-      },
-      {
-        "id": "s2",
-        "text": "The cup from K is still warm. Vega doesn't drink it. She tears the sleeve off."
-      },
-      {
-        "id": "s3",
-        "text": "Under the sleeve, written in coffee. Locker 8. Central Station."
-      },
-      {
-        "id": "s4",
-        "text": "But here is the problem. K didn't write that. B did."
-      },
-      {
-        "id": "s5",
-        "text": "Before the snipers fired, B slipped out the back, and hid it under his message, where only Vega would look."
-      },
-      {
-        "id": "s6",
-        "text": "So B wasn't taken. She ran. And she left Vega a trail."
-      },
-      {
-        "id": "s7",
-        "text": "Central Station. Vega has 6 minutes left."
-      },
-      {
-        "id": "s8",
-        "text": "Locker 8. The code is on the receipt. 0 8 1 4."
-      },
-      {
-        "id": "s9",
-        "text": "Inside, B's badge, and a file. Every agent K ever sold. That is what K wants."
-      },
-      {
-        "id": "s10",
-        "text": "Then a phone inside the locker starts ringing."
-      },
-      {
-        "id": "s11",
-        "text": "K's voice. Thank you, Vega. You found it for me. Every exit turns red."
-      },
-      {
-        "id": "s12",
-        "text": "Where is B, and who told K about locker 8? Comment your theory, and follow so you don't miss part 9."
-      }
-    ]
-  },
-  "fact-012-fakemovie": {
-    "voice": "spy",
-    "lines": [
-      {
-        "id": "s1",
-        "text": "You get 1 shot to fly 6 hidden Americans out of Tehran, but your only cover is a movie that never existed. How?"
-      },
-      {
-        "id": "s2",
-        "text": "1979. Militants seize the US Embassy in Tehran."
-      },
-      {
-        "id": "s3",
-        "text": "But 6 diplomats escape, and hide with Canadian Embassy officers."
-      },
-      {
-        "id": "s4",
-        "text": "The CIA's cover story? A fake Hollywood movie."
-      },
-      {
-        "id": "s5",
-        "text": "A fake studio. A fake sci-fi film called Argo. It even ran ads."
-      },
-      {
-        "id": "s6",
-        "text": "Canada gave them passports. The CIA sent disguises."
-      },
-      {
-        "id": "s7",
-        "text": "Early morning, 1980. The fake film crew walks through the airport, and flies to Zurich."
-      },
-      {
-        "id": "s8",
-        "text": "The CIA kept it secret until 1997. Source, the CIA museum."
-      }
-    ]
-  },
-  "fact-011-pipe": {
-    "voice": "spy",
-    "lines": [
-      {
-        "id": "s1",
-        "text": "You'd never look twice at this pipe. But one bite, and you'd hear a secret CIA radio message, with zero speakers. How?"
-      },
-      {
-        "id": "s2",
-        "text": "To everyone around you, it's just a man with a pipe."
-      },
-      {
-        "id": "s3",
-        "text": "But this pipe was modified. Hidden inside, a subminiature radio receiver."
-      },
-      {
-        "id": "s4",
-        "text": "So how do you hear a radio with no speaker?"
-      },
-      {
-        "id": "s5",
-        "text": "You bite down. The sound travels by bone conduction, from your jaw to your ear canal."
-      },
-      {
-        "id": "s6",
-        "text": "So you could listen to the signal, and nobody around you would notice."
-      },
-      {
-        "id": "s7",
-        "text": "Source, the CIA museum. Would you notice? Follow for a new file every day."
-      }
-    ]
-  },
-  "fact-013-greatseal": {
-    "voice": "spy",
-    "lines": [
-      {
-        "id": "s1",
-        "text": "You'd never suspect this gift from school children. But for 6 years it secretly listened to the US ambassador. How?"
-      },
-      {
-        "id": "s2",
-        "text": "In 1945, Soviet school children gave the US ambassador a carving of the Great Seal."
-      },
-      {
-        "id": "s3",
-        "text": "It hung in his office in Moscow until 1952, when the State Department found out it was bugged."
-      },
-      {
-        "id": "s4",
-        "text": "But the bug isn't the strange part. It was passive, and only switched on when the Soviets wanted."
-      },
-      {
-        "id": "s5",
-        "text": "From a van outside, they beamed radio waves into the office, and read the tiny movements of the hidden microphone."
-      },
-      {
-        "id": "s6",
-        "text": "Radio waves off? The bug was virtually impossible to detect."
-      },
-      {
-        "id": "s7",
-        "text": "Source, the NSA's National Cryptologic Museum. Would you have spotted it?"
-      }
-    ]
-  },
-  "ep9-platform8": {
-    "voice": "spy",
-    "lines": [
-      {
-        "id": "s1",
-        "text": "You have 30 seconds, 4 snipers on you, and the only file that can expose your handler. One wrong door and you die. Which way do you run?"
-      },
-      {
-        "id": "s2",
-        "text": "Vega doesn't run for a door. She pulls the fire alarm."
-      },
-      {
-        "id": "s3",
-        "text": "Sprinklers. Hundreds of commuters flood the hall. The red dots lose her in the crowd."
-      },
-      {
-        "id": "s4",
-        "text": "But the alarm wasn't the escape. It was a signal."
-      },
-      {
-        "id": "s5",
-        "text": "Platform 8. A train door opens early. Someone is holding it."
-      },
-      {
-        "id": "s6",
-        "text": "It's B. She pulls Vega in. The doors slam shut."
-      },
-      {
-        "id": "s7",
-        "text": "The snipers reach the platform. Too late."
-      },
-      {
-        "id": "s8",
-        "text": "Vega holds up B's badge from the locker, and turns it over."
-      },
-      {
-        "id": "s9",
-        "text": "Recruited by K. B was his agent first. She turned when she read the ledger."
-      },
-      {
-        "id": "s10",
-        "text": "Vega opens it. Name after name. Every one stamped sold."
-      },
-      {
-        "id": "s11",
-        "text": "The last page has her own name. Vega. Sold. Payment due tonight."
-      },
-      {
-        "id": "s12",
-        "text": "So who bought Vega? Comment your theory, and follow so you don't miss part 10."
-      }
-    ]
-  },
-  "fact-014-matchbox": {
-    "voice": "spy",
-    "lines": [
-      {
-        "id": "s1",
-        "text": "You'd never look twice at this 6 centimeter matchbox. But behind enemy lines in World War 2, it was a secret spy camera. How?"
-      },
-      {
-        "id": "s2",
-        "text": "Kodak built it for the OSS, America's first intelligence agency, in the shape of a matchbox."
-      },
-      {
-        "id": "s3",
-        "text": "And its disguise could change. Just add a matchbox label from the country where it would be used."
-      },
-      {
-        "id": "s4",
-        "text": "But how do you work a camera you can't even look at?"
-      },
-      {
-        "id": "s5",
-        "text": "By feel. Few settings, rugged controls, and 16 millimeter film."
-      },
-      {
-        "id": "s6",
-        "text": "Resistance fighters carried it behind the lines, to photograph targets and for propaganda."
-      },
-      {
-        "id": "s7",
-        "text": "Source, the CIA museum. Would you spot it? Follow for a new file every day."
-      }
-    ]
-  },
-  "fact-016-enigma": {
-    "voice": "spy",
-    "lines": [
-      {
-        "id": "s1",
-        "text": "You'd never crack this machine. The Germans believed nobody could. But in 1932, 3 Polish mathematicians did. How?"
-      },
-      {
-        "id": "s2",
-        "text": "The machine was Enigma, the German cipher machine."
-      },
-      {
-        "id": "s3",
-        "text": "In December 1932, three Polish mathematicians went to work."
-      },
-      {
-        "id": "s4",
-        "text": "With math and months of hard work, they cracked its wiring, its stepping and its setup."
-      },
-      {
-        "id": "s5",
-        "text": "But that wasn't enough. Enigma had a new key setup every single day."
-      },
-      {
-        "id": "s6",
-        "text": "So they designed their own machine, the Bomba, to find each day's key fast."
-      },
-      {
-        "id": "s7",
-        "text": "Because of their work, the Allies read Enigma messages through much of World War Two."
-      },
-      {
-        "id": "s8",
-        "text": "Source, the NSA's National Cryptologic Museum. Would you have cracked it?"
-      }
-    ]
-  },
-  "fact-015-limpinglady": {
-    "voice": "spy",
-    "lines": [
-      {
-        "id": "s1",
-        "text": "You'd never suspect this woman with 1 artificial leg. But the Gestapo desperately wanted her caught. Why?"
-      },
-      {
-        "id": "s2",
-        "text": "Virginia Hall lost a leg in a hunting accident, and the foreign service rejected her."
-      },
-      {
-        "id": "s3",
-        "text": "So in World War Two, she went into France, undercover as a journalist."
-      },
-      {
-        "id": "s4",
-        "text": "She built spy networks and helped downed pilots escape, until she was one of France's most wanted."
-      },
-      {
-        "id": "s5",
-        "text": "She hiked over the Pyrenees into Spain. But she didn't stay safe."
-      },
-      {
-        "id": "s6",
-        "text": "She went back in, disguised as an old woman."
-      },
-      {
-        "id": "s7",
-        "text": "1,500 resistance fighters fought under her. Her reward? The Distinguished Service Cross."
-      },
-      {
-        "id": "s8",
-        "text": "Her artificial leg's name? Cuthbert. Source, the CIA."
-      }
-    ]
-  }
+ "spy-coffee": {
+  "voice": "spy",
+  "lines": [
+   {
+    "id": "s1",
+    "text": "This coffee is worth forty million dollars."
+   },
+   {
+    "id": "s2",
+    "text": "Agent Vega has one job. Swap the cup, before the courier takes a sip."
+   },
+   {
+    "id": "s3",
+    "text": "Hidden in the lid, a microchip with the name of every agent alive."
+   },
+   {
+    "id": "s4",
+    "text": "Three. Two. Swap."
+   },
+   {
+    "id": "s5",
+    "text": "A clean escape. Except, the chip is gone."
+   },
+   {
+    "id": "s6",
+    "text": "Because the barista ordered first."
+   },
+   {
+    "id": "s7",
+    "text": "Your coffee is ready, Agent. Who is the real spy? Tell me below."
+   }
+  ]
+ },
+ "spy-disarm": {
+  "voice": "spy",
+  "lines": [
+   {
+    "id": "s1",
+    "text": "You have thirty seconds. So does this video."
+   },
+   {
+    "id": "s2",
+    "text": "Three wires. One stops the bomb. The other two, don't."
+   },
+   {
+    "id": "s3",
+    "text": "Yellow was a trap. Now the clock runs twice as fast."
+   },
+   {
+    "id": "s4",
+    "text": "The X ray shows red and blue. Both live. The manual? Torn in half."
+   },
+   {
+    "id": "s5",
+    "text": "No more time. I'm cutting the"
+   },
+   {
+    "id": "s6",
+    "text": "Which wire would you cut? Red, or blue?"
+   },
+   {
+    "id": "s7",
+    "text": "Comment now. Wrong answers restart the clock."
+   }
+  ]
+ },
+ "spy-pen": {
+  "voice": "spy",
+  "lines": [
+   {
+    "id": "s1",
+    "text": "This pen saved the world. Five times. In one night."
+   },
+   {
+    "id": "s2",
+    "text": "Click one. Grappling hook."
+   },
+   {
+    "id": "s3",
+    "text": "Click two. Smoke screen."
+   },
+   {
+    "id": "s4",
+    "text": "Click three. Laser cutter."
+   },
+   {
+    "id": "s5",
+    "text": "Click four. Hologram decoy."
+   },
+   {
+    "id": "s6",
+    "text": "Click five. It writes. She signs the guard's notebook. Better luck next time."
+   },
+   {
+    "id": "s7",
+    "text": "What does click six do? Comment your guess."
+   }
+  ]
+ },
+ "kids-banana": {
+  "voice": "kids",
+  "lines": [
+   {
+    "id": "s1",
+    "text": "Uh oh! A banana peel!"
+   },
+   {
+    "id": "s2",
+    "text": "Grandpa Gus is not falling for that. Not today, banana!"
+   },
+   {
+    "id": "s3",
+    "text": "Hup! Hup! Hooray! He jumps them all!"
+   },
+   {
+    "id": "s4",
+    "text": "But wait. A skateboard? Whoaaa!"
+   },
+   {
+    "id": "s5",
+    "text": "Bonk! Bonk! Bonk! Everybody slips except Grandpa!"
+   },
+   {
+    "id": "s6",
+    "text": "Grandpa wins! Time for a banana snack."
+   },
+   {
+    "id": "s7",
+    "text": "Uh oh. Who slips next? Tell us in the comments!"
+   }
+  ]
+ },
+ "kids-cookie": {
+  "voice": "kids",
+  "lines": [
+   {
+    "id": "s1",
+    "text": "One last cookie. One very hungry cat."
+   },
+   {
+    "id": "s2",
+    "text": "Plan A. Jump! Splat!"
+   },
+   {
+    "id": "s3",
+    "text": "Plan B. A super tall pillow tower! Wobble, wobble!"
+   },
+   {
+    "id": "s4",
+    "text": "Plan C. Balloons! Up, up, up! Pop!"
+   },
+   {
+    "id": "s5",
+    "text": "Plan D. The mega spoon catapult! Boing!"
+   },
+   {
+    "id": "s6",
+    "text": "Yes! The lid is open! But Mousey got there first!"
+   },
+   {
+    "id": "s7",
+    "text": "Who should get the cookie? Cat, or mouse?"
+   }
+  ]
+ },
+ "kids-rocket": {
+  "voice": "kids",
+  "lines": [
+   {
+    "id": "s1",
+    "text": "Three, two, one, burp!"
+   },
+   {
+    "id": "s2",
+    "text": "Meet Milo. His cardboard rocket runs on burps!"
+   },
+   {
+    "id": "s3",
+    "text": "One sip, one tiny burp. Nothing happens."
+   },
+   {
+    "id": "s4",
+    "text": "Bigger sip! Bigger burp! The rocket hops!"
+   },
+   {
+    "id": "s5",
+    "text": "Uh oh. Buddy found the soda."
+   },
+   {
+    "id": "s6",
+    "text": "Mega burp! Buddy, no!"
+   },
+   {
+    "id": "s7",
+    "text": "Buddy is going to the moon! Where will he land? Comment below!"
+   }
+  ]
+ },
+ "ep2-disarm60": {
+  "voice": "spy",
+  "lines": [
+   {
+    "id": "s1",
+    "text": "You have 60 seconds before you lose everything, and almost nobody picks the right wire. Which one would you cut?"
+   },
+   {
+    "id": "s2",
+    "text": "Agent Vega found it under the stage of the city opera. The curtain rises in one minute."
+   },
+   {
+    "id": "s3",
+    "text": "Three wires. Red. Blue. Yellow. One of them stops it. The other two make it worse."
+   },
+   {
+    "id": "s4",
+    "text": "Her tech whispers in her earpiece. Cut the yellow. Now."
+   },
+   {
+    "id": "s5",
+    "text": "Yellow was a trap. The clock just started running twice as fast."
+   },
+   {
+    "id": "s6",
+    "text": "Because the voice in her earpiece was never her tech. Someone wanted her to fail."
+   },
+   {
+    "id": "s7",
+    "text": "The X ray shows it. Red is live. Blue is live. Only one of them is real."
+   },
+   {
+    "id": "s8",
+    "text": "The manual has the answer. Always cut the. And the rest of the page is gone."
+   },
+   {
+    "id": "s9",
+    "text": "Five seconds. No more time. She cuts the"
+   },
+   {
+    "id": "s10",
+    "text": "Which wire would you have cut? Red, or blue?"
+   },
+   {
+    "id": "s11",
+    "text": "Comment your answer. Part two shows who was right."
+   }
+  ]
+ },
+ "ep3-pen60": {
+  "voice": "spy",
+  "lines": [
+   {
+    "id": "s1",
+    "text": "You have walked past this 2 dollar pen a hundred times, but nobody knows why 9 guards failed to stop it."
+   },
+   {
+    "id": "s2",
+    "text": "Agent Vega had one night to steal one file from the tallest tower in the city. Her only gear? This pen."
+   },
+   {
+    "id": "s3",
+    "text": "Click one. A grappling line. Forty floors, in four seconds."
+   },
+   {
+    "id": "s4",
+    "text": "Guards on the roof. Click two. Smoke."
+   },
+   {
+    "id": "s5",
+    "text": "Inside, a laser grid. Click three. A cutter, hot enough to slice the beams."
+   },
+   {
+    "id": "s6",
+    "text": "Click four. A hologram of Vega stands perfectly still, while the real one walks away."
+   },
+   {
+    "id": "s7",
+    "text": "She has the file. But the last guard is blocking the only exit."
+   },
+   {
+    "id": "s8",
+    "text": "Nine guards down. One to go. Click five."
+   },
+   {
+    "id": "s9",
+    "text": "It writes. She signs his logbook. Better luck next time."
+   },
+   {
+    "id": "s10",
+    "text": "By the time he looks up, she is gone."
+   },
+   {
+    "id": "s11",
+    "text": "So what does click six do? Comment your guess."
+   }
+  ]
+ },
+ "fact-cat": {
+  "voice": "spy",
+  "lines": [
+   {
+    "id": "s1",
+    "text": "You have been told the CIA spy cat died. Almost nobody knows why that story was never true."
+   },
+   {
+    "id": "s2",
+    "text": "In 1964, CIA scientists hid a microphone in a cat's ear, and a tiny radio transmitter under its fur."
+   },
+   {
+    "id": "s3",
+    "text": "The plan. Let the cat stroll up to secret conversations on park benches, and listen in."
+   },
+   {
+    "id": "s4",
+    "text": "The technology worked. The cat did not. It went wherever it wanted. Like every cat, ever."
+   },
+   {
+    "id": "s5",
+    "text": "The program ended in 1967, and never ran a real mission. The famous taxi story? The CIA says a former official admitted it was a joke."
+   },
+   {
+    "id": "s6",
+    "text": "Source, the CIA's own website. Would you trust a cat with a secret? Follow for a new declassified file every day."
+   }
+  ]
+ },
+ "fact-dragonfly": {
+  "voice": "spy",
+  "lines": [
+   {
+    "id": "s1",
+    "text": "You would swat this 1970s CIA spy dragonfly in a second, but why did a 5 mile breeze make it fail?"
+   },
+   {
+    "id": "s2",
+    "text": "They called it the Insectothopter. A tiny listening device, disguised as a dragonfly."
+   },
+   {
+    "id": "s3",
+    "text": "The first choice was a bumblebee. But bees fly in crazy zigzags, and people swat at them."
+   },
+   {
+    "id": "s4",
+    "text": "The dragonfly had a tiny engine to flap its wings, and it was steered by a laser beam. It could fly 200 meters in 60 seconds."
+   },
+   {
+    "id": "s5",
+    "text": "The catch? Any crosswind over five miles an hour blew it off course. It never became operational."
+   },
+   {
+    "id": "s6",
+    "text": "Source, the CIA's own website. What animal would you turn into a spy? Follow for a new declassified file every day."
+   }
+  ]
+ },
+ "fact-rat": {
+  "voice": "spy",
+  "lines": [
+   {
+    "id": "s1",
+    "text": "You would never pick up a dead rat, which is why Cold War spies risked their secrets inside them. But how did they stop cats?"
+   },
+   {
+    "id": "s2",
+    "text": "A dead drop lets a spy leave a message for someone, without ever meeting them."
+   },
+   {
+    "id": "s3",
+    "text": "The trick is to hide it inside something so disgusting, nobody would ever touch it."
+   },
+   {
+    "id": "s4",
+    "text": "So the rat was hollowed out, the message sealed inside, then sewn back up and left at a secret spot."
+   },
+   {
+    "id": "s5",
+    "text": "One problem. Hungry cats. So officers doused the rats in a smell that cats hate."
+   },
+   {
+    "id": "s6",
+    "text": "Source, the CIA's own website. Gross, or genius? Follow for a new declassified file every day."
+   }
+  ]
+ },
+ "ep4-disarm-p2": {
+  "voice": "spy",
+  "lines": [
+   {
+    "id": "s1",
+    "text": "If you cut red, you lost the opera. If you cut blue, you lost too. Here is why almost nobody survives this bomb."
+   },
+   {
+    "id": "s2",
+    "text": "Rewind. One second on the clock. Look closer at the X ray."
+   },
+   {
+    "id": "s3",
+    "text": "The red wire runs to the timer. But the blue wire runs somewhere else. To a tiny radio receiver."
+   },
+   {
+    "id": "s4",
+    "text": "That receiver is listening for a signal. From the same fake voice that was in her earpiece."
+   },
+   {
+    "id": "s5",
+    "text": "Cut red, and the timer stops, but he can still set it off by radio. Cut blue, and he loses control, but the clock keeps running."
+   },
+   {
+    "id": "s6",
+    "text": "So Vega cuts both. Blue first, to cut him off. Then red, with less than a second left."
+   },
+   {
+    "id": "s7",
+    "text": "Zero. The curtain rises. Nobody in the audience ever knew."
+   },
+   {
+    "id": "s8",
+    "text": "Then the voice in her earpiece speaks, one last time. Nice work, Agent Vega. Now check your coffee."
+   },
+   {
+    "id": "s9",
+    "text": "Who is behind the voice? Comment your theory. The next file opens soon."
+   }
+  ]
+ },
+ "fact-pigeon": {
+  "voice": "spy",
+  "lines": [
+   {
+    "id": "s1",
+    "text": "You have never looked twice at a pigeon, but why did the CIA risk a spy camera on one during the Cold War?"
+   },
+   {
+    "id": "s2",
+    "text": "The CIA's Office of Research and Development built a camera so tiny and light, a pigeon could carry it."
+   },
+   {
+    "id": "s3",
+    "text": "It was strapped to the bird's chest, with a little harness."
+   },
+   {
+    "id": "s4",
+    "text": "The pigeon was released over a secret area in a foreign country. The camera snapped pictures, as the bird flew back home."
+   },
+   {
+    "id": "s5",
+    "text": "Why a pigeon? Because they are everywhere. Who would ever think a pigeon was a spy?"
+   },
+   {
+    "id": "s6",
+    "text": "Source, the CIA's own website. What animal would you trust with a spy camera? Follow for a new declassified file every day."
+   }
+  ]
+ },
+ "fact-tiger": {
+  "voice": "spy",
+  "lines": [
+   {
+    "id": "s1",
+    "text": "This 10 centimeter spy sensor could feel you walking 300 meters away, but you would never touch it. Why?"
+   },
+   {
+    "id": "s2",
+    "text": "During the Vietnam War, CIA scientists needed to watch who was moving through the jungle."
+   },
+   {
+    "id": "s3",
+    "text": "So they disguised a sensor as something nobody wants to touch. Tiger droppings."
+   },
+   {
+    "id": "s4",
+    "text": "It felt and counted the vibrations of passing people, vehicles and animals, up to 300 meters away."
+   },
+   {
+    "id": "s5",
+    "text": "Just 10 point 3 centimeters long, with tiny power cells and a built in antenna, it sent its data out in coded pulses."
+   },
+   {
+    "id": "s6",
+    "text": "Source, the CIA's own website. Gross, or genius? Follow for a new declassified file every day."
+   }
+  ]
+ },
+ "ep2-disarm60-de": {
+  "voice": "spy-de",
+  "lines": [
+   {
+    "id": "s1",
+    "text": "Du hast 60 Sekunden, bevor du alles verlierst, und fast niemand wählt den richtigen Draht. Welchen würdest du durchschneiden?"
+   },
+   {
+    "id": "s2",
+    "text": "Agent Vega hat sie unter der Bühne der Stadtoper gefunden. In einer Minute hebt sich der Vorhang."
+   },
+   {
+    "id": "s3",
+    "text": "Drei Drähte. Rot. Blau. Gelb. Einer stoppt die Bombe. Die anderen beiden machen alles schlimmer."
+   },
+   {
+    "id": "s4",
+    "text": "Ihr Techniker flüstert in ihr Headset. Schneide den gelben. Jetzt."
+   },
+   {
+    "id": "s5",
+    "text": "Gelb war eine Falle. Die Uhr läuft jetzt doppelt so schnell."
+   },
+   {
+    "id": "s6",
+    "text": "Denn die Stimme im Headset war nie ihr Techniker. Jemand wollte, dass sie scheitert."
+   },
+   {
+    "id": "s7",
+    "text": "Das Röntgenbild zeigt es. Rot ist scharf. Blau ist scharf. Nur einer davon ist echt."
+   },
+   {
+    "id": "s8",
+    "text": "Das Handbuch hat die Antwort. Schneide immer den. Und der Rest der Seite fehlt."
+   },
+   {
+    "id": "s9",
+    "text": "Fünf Sekunden. Keine Zeit mehr. Sie schneidet den"
+   },
+   {
+    "id": "s10",
+    "text": "Welchen Draht hättest du geschnitten? Rot, oder blau?"
+   },
+   {
+    "id": "s11",
+    "text": "Schreib deine Antwort in die Kommentare. Teil zwei zeigt, wer recht hatte."
+   }
+  ]
+ },
+ "ep2-disarm60-es": {
+  "voice": "spy-es",
+  "lines": [
+   {
+    "id": "s1",
+    "text": "Tienes 60 segundos antes de perderlo todo, y casi nadie elige el cable correcto. ¿Cuál cortarías?"
+   },
+   {
+    "id": "s2",
+    "text": "La agente Vega la encontró bajo el escenario de la ópera de la ciudad. El telón se levanta en un minuto."
+   },
+   {
+    "id": "s3",
+    "text": "Tres cables. Rojo. Azul. Amarillo. Uno detiene la bomba. Los otros dos lo empeoran todo."
+   },
+   {
+    "id": "s4",
+    "text": "Su técnico le susurra por el auricular. Corta el amarillo. Ya."
+   },
+   {
+    "id": "s5",
+    "text": "El amarillo era una trampa. El reloj ahora corre el doble de rápido."
+   },
+   {
+    "id": "s6",
+    "text": "Porque la voz del auricular nunca fue su técnico. Alguien quería que fallara."
+   },
+   {
+    "id": "s7",
+    "text": "La radiografía lo muestra. El rojo está activo. El azul está activo. Solo uno es real."
+   },
+   {
+    "id": "s8",
+    "text": "El manual tiene la respuesta. Corta siempre el. Y el resto de la página no está."
+   },
+   {
+    "id": "s9",
+    "text": "Cinco segundos. No hay tiempo. Ella corta el"
+   },
+   {
+    "id": "s10",
+    "text": "¿Qué cable habrías cortado tú? ¿Rojo, o azul?"
+   },
+   {
+    "id": "s11",
+    "text": "Comenta tu respuesta. La segunda parte revela quién tenía razón."
+   }
+  ]
+ },
+ "ep3-pen60-de": {
+  "voice": "spy-de",
+  "lines": [
+   {
+    "id": "s1",
+    "text": "Du bist schon hundertmal an diesem Zwei-Dollar-Stift vorbeigelaufen, aber niemand weiß, warum neun Wachen ihn nicht stoppen konnten."
+   },
+   {
+    "id": "s2",
+    "text": "Agent Vega hatte eine Nacht, um eine einzige Akte aus dem höchsten Turm der Stadt zu stehlen. Ihre einzige Ausrüstung? Dieser Stift."
+   },
+   {
+    "id": "s3",
+    "text": "Klick eins. Ein Enterhaken. Vierzig Stockwerke, in vier Sekunden."
+   },
+   {
+    "id": "s4",
+    "text": "Wachen auf dem Dach. Klick zwei. Rauch."
+   },
+   {
+    "id": "s5",
+    "text": "Drinnen ein Lasergitter. Klick drei. Ein Schneider, heiß genug, um die Strahlen zu durchtrennen."
+   },
+   {
+    "id": "s6",
+    "text": "Klick vier. Ein Hologramm von Vega steht völlig still, während die echte einfach davongeht."
+   },
+   {
+    "id": "s7",
+    "text": "Sie hat die Akte. Aber die letzte Wache blockiert den einzigen Ausgang."
+   },
+   {
+    "id": "s8",
+    "text": "Neun Wachen erledigt. Eine noch. Klick fünf."
+   },
+   {
+    "id": "s9",
+    "text": "Er schreibt. Sie unterschreibt in seinem Logbuch. Viel Glück beim nächsten Mal."
+   },
+   {
+    "id": "s10",
+    "text": "Als er aufblickt, ist sie verschwunden."
+   },
+   {
+    "id": "s11",
+    "text": "Also, was macht Klick sechs? Schreib deinen Tipp in die Kommentare."
+   }
+  ]
+ },
+ "ep3-pen60-es": {
+  "voice": "spy-es",
+  "lines": [
+   {
+    "id": "s1",
+    "text": "Has pasado junto a este bolígrafo de dos dólares cien veces, pero nadie sabe por qué nueve guardias no pudieron detenerlo."
+   },
+   {
+    "id": "s2",
+    "text": "La agente Vega tenía una noche para robar un solo archivo de la torre más alta de la ciudad. ¿Su único equipo? Este bolígrafo."
+   },
+   {
+    "id": "s3",
+    "text": "Clic uno. Un gancho. Cuarenta pisos, en cuatro segundos."
+   },
+   {
+    "id": "s4",
+    "text": "Guardias en la azotea. Clic dos. Humo."
+   },
+   {
+    "id": "s5",
+    "text": "Adentro, una red de láseres. Clic tres. Un cortador tan caliente que corta los rayos."
+   },
+   {
+    "id": "s6",
+    "text": "Clic cuatro. Un holograma de Vega se queda quieto, mientras la verdadera se aleja."
+   },
+   {
+    "id": "s7",
+    "text": "Tiene el archivo. Pero el último guardia bloquea la única salida."
+   },
+   {
+    "id": "s8",
+    "text": "Nueve guardias fuera. Queda uno. Clic cinco."
+   },
+   {
+    "id": "s9",
+    "text": "Escribe. Ella firma en su libreta. Mejor suerte la próxima vez."
+   },
+   {
+    "id": "s10",
+    "text": "Cuando él levanta la vista, ella ya no está."
+   },
+   {
+    "id": "s11",
+    "text": "Entonces, ¿qué hace el clic seis? Comenta tu respuesta."
+   }
+  ]
+ },
+ "ep5-handler": {
+  "voice": "spy",
+  "lines": [
+   {
+    "id": "s1",
+    "text": "You would never check under a coffee lid, but Vega did, and the chip she lost 3 days ago was still sending every move. Why?"
+   },
+   {
+    "id": "s2",
+    "text": "Under the lid. A microchip. The same one the barista stole."
+   },
+   {
+    "id": "s3",
+    "text": "And it is still transmitting. Every step she took, someone was listening."
+   },
+   {
+    "id": "s4",
+    "text": "But that is not the real problem. The signal leads back here. Café Noir."
+   },
+   {
+    "id": "s5",
+    "text": "Three people were inside. One of them is the voice."
+   },
+   {
+    "id": "s6",
+    "text": "The courier? Fast asleep."
+   },
+   {
+    "id": "s7",
+    "text": "The barista? Gone. Apron still swinging."
+   },
+   {
+    "id": "s8",
+    "text": "Which leaves the one person Vega never suspected."
+   },
+   {
+    "id": "s9",
+    "text": "Her own handler. The man who gives her every mission."
+   },
+   {
+    "id": "s10",
+    "text": "Good morning, Agent Vega, he says. Enjoy the coffee?"
+   },
+   {
+    "id": "s11",
+    "text": "She crushes the chip. Now he cannot hear her. But she cannot hear him either."
+   },
+   {
+    "id": "s12",
+    "text": "Can Vega trust anyone now? Comment who you think is next."
+   }
+  ]
+ },
+ "ep6-barista": {
+  "voice": "spy",
+  "lines": [
+   {
+    "id": "s1",
+    "text": "You would never drink a coffee left for you on a rooftop, but Vega did, because 3 words on the cup could save her life. Why?"
+   },
+   {
+    "id": "s2",
+    "text": "Nobody followed her up here. But the cup is still warm."
+   },
+   {
+    "id": "s3",
+    "text": "Her handler just burned her. And on the sleeve, three words. Trust me. B."
+   },
+   {
+    "id": "s4",
+    "text": "But here is the twist. B is the barista. The thief who stole her chip."
+   },
+   {
+    "id": "s5",
+    "text": "Three days ago, she swapped the cups right under Vega's nose."
+   },
+   {
+    "id": "s6",
+    "text": "Midnight. Café Noir. Chairs up. Lights off."
+   },
+   {
+    "id": "s7",
+    "text": "The barista steps out from the dark, hands up. No weapon."
+   },
+   {
+    "id": "s8",
+    "text": "Then she flips her apron. A badge. Internal Affairs."
+   },
+   {
+    "id": "s9",
+    "text": "She was never stealing the chip. She was planting it, to catch the handler."
+   },
+   {
+    "id": "s10",
+    "text": "Then two red dots slide across the window."
+   },
+   {
+    "id": "s11",
+    "text": "He found them both. The barista whispers one word. Run."
+   },
+   {
+    "id": "s12",
+    "text": "So who is really on Vega's side? Comment barista or handler, and follow so you don't miss part 7."
+   }
+  ]
+ },
+ "fact-corona": {
+  "voice": "spy",
+  "lines": [
+   {
+    "id": "s1",
+    "text": "Your plane gets one shot to catch spy film falling from space. Miss, and you fail. But how?"
+   },
+   {
+    "id": "s2",
+    "text": "This was CORONA, a secret CIA satellite the public knew as a science program."
+   },
+   {
+    "id": "s3",
+    "text": "From orbit it photographed the Soviet Union, then dropped its film in a capsule on a parachute."
+   },
+   {
+    "id": "s4",
+    "text": "Over the Pacific, a plane with a trapeze hook snagged the parachute and reeled it in."
+   },
+   {
+    "id": "s5",
+    "text": "But the first 13 missions failed to bring back a single usable image."
+   },
+   {
+    "id": "s6",
+    "text": "Then, in August 1960, mission 14 worked. One mission beat all earlier U-2 spy flights combined."
+   },
+   {
+    "id": "s7",
+    "text": "Source, the CIA museum. Could you make that catch?"
+   }
+  ]
+ },
+ "fact-catfish": {
+  "voice": "spy",
+  "lines": [
+   {
+    "id": "s1",
+    "text": "You'd never look twice at this 61 centimeter catfish. But the CIA built it to spy. What was it after?"
+   },
+   {
+    "id": "s2",
+    "text": "Meet Charlie. A robot fish the CIA built in the 1990s."
+   },
+   {
+    "id": "s3",
+    "text": "Its mission: swim upstream and grab a water sample, undetected."
+   },
+   {
+    "id": "s4",
+    "text": "But the water wasn't the secret. What was in it was."
+   },
+   {
+    "id": "s5",
+    "text": "CIA scientists tested it for things like nuclear runoff or biochemical agents."
+   },
+   {
+    "id": "s6",
+    "text": "Radio gear in its body, a motor in its tail, steered by a radio handset."
+   },
+   {
+    "id": "s7",
+    "text": "And Charlie had a partner. Charlene."
+   },
+   {
+    "id": "s8",
+    "text": "Source, the CIA museum. Would you suspect a fish? Follow for a new file every day."
+   }
+  ]
+ },
+ "fact-spike": {
+  "voice": "spy",
+  "lines": [
+   {
+    "id": "s1",
+    "text": "You can never be seen with your handler. So the CIA gave you this 20 centimeter graveyard spike. What goes inside?"
+   },
+   {
+    "id": "s2",
+    "text": "It's a real CIA spy tool. A dead drop spike."
+   },
+   {
+    "id": "s3",
+    "text": "One spy leaves material at a secret spot. Another picks it up later. They never meet."
+   },
+   {
+    "id": "s4",
+    "text": "But the spike wasn't the clever part. Where it hid was."
+   },
+   {
+    "id": "s5",
+    "text": "It was made to look like a cemetery spike, so it never drew unwanted attention."
+   },
+   {
+    "id": "s6",
+    "text": "Push it into the ground. It's hollow, and it could hold messages, documents or film."
+   },
+   {
+    "id": "s7",
+    "text": "No meeting. No contact. Just a spike in the grass."
+   },
+   {
+    "id": "s8",
+    "text": "Source, the CIA museum. Would you spot it? Follow for a new file every day."
+   }
+  ]
+ },
+ "ep7-receipt": {
+  "voice": "spy",
+  "lines": [
+   {
+    "id": "s1",
+    "text": "You have 3 seconds before 2 snipers fire, and the only clue that can save your life is a coffee receipt. Vega read it. Who did it name?"
+   },
+   {
+    "id": "s2",
+    "text": "They hit the floor. Every cup on the counter explodes."
+   },
+   {
+    "id": "s3",
+    "text": "B rips the last receipt out of the till. Three days ago, one order came in before Vega's."
+   },
+   {
+    "id": "s4",
+    "text": "But here is the problem. That customer never drank his coffee."
+   },
+   {
+    "id": "s5",
+    "text": "Grey coat. Window seat. He ordered first, so he could watch the swap."
+   },
+   {
+    "id": "s6",
+    "text": "The receipt has one letter on it. K. And two coffees."
+   },
+   {
+    "id": "s7",
+    "text": "Across the street, a man in a grey coat raises a cup. K. Her own handler."
+   },
+   {
+    "id": "s8",
+    "text": "Vega checks the chip. It is still transmitting, straight to him."
+   },
+   {
+    "id": "s9",
+    "text": "So she does the one thing he would never expect. She drowns it in coffee."
+   },
+   {
+    "id": "s10",
+    "text": "Signal lost. The red dots vanish. So does K."
+   },
+   {
+    "id": "s11",
+    "text": "Vega turns around. B is gone. On the counter, a fresh cup. See you soon. K."
+   },
+   {
+    "id": "s12",
+    "text": "Did B run, or did K take her? Comment your theory, and follow so you don't miss part 8."
+   }
+  ]
+ },
+ "fact-azorian": {
+  "voice": "spy",
+  "lines": [
+   {
+    "id": "s1",
+    "text": "You get one claw to lift a nuclear Soviet sub from 16,500 feet down, with Soviet ships watching. Fail, and it's lost for good. How?"
+   },
+   {
+    "id": "s2",
+    "text": "In 1968, Soviet sub K-129 sank, carrying nuclear missiles."
+   },
+   {
+    "id": "s3",
+    "text": "The CIA's cover story? Billionaire Howard Hughes was mining the sea floor."
+   },
+   {
+    "id": "s4",
+    "text": "In 1974, his ship lowered a giant claw, pipe by pipe, and grabbed the hull."
+   },
+   {
+    "id": "s5",
+    "text": "But halfway up, the sub broke apart, and part of it sank back down."
+   },
+   {
+    "id": "s6",
+    "text": "Then a burglary at a Hughes office blew the cover, and mission two was cancelled."
+   },
+   {
+    "id": "s7",
+    "text": "Source, the CIA museum. Genius, or waste?"
+   }
+  ]
+ },
+ "fact-coin": {
+  "voice": "spy",
+  "lines": [
+   {
+    "id": "s1",
+    "text": "You'd never look twice at this 4 centimeter coin. But the CIA hid secret film inside it. How?"
+   },
+   {
+    "id": "s2",
+    "text": "It looks like an Eisenhower silver dollar. Ordinary pocket change."
+   },
+   {
+    "id": "s3",
+    "text": "But it's a CIA concealment device. And it's hollow."
+   },
+   {
+    "id": "s4",
+    "text": "So what fits inside a coin just 3 millimeters thick?"
+   },
+   {
+    "id": "s5",
+    "text": "Secret messages. Or film. Hidden inside, so they could be sent secretly."
+   },
+   {
+    "id": "s6",
+    "text": "Because it looks like ordinary pocket change, it's almost undetectable."
+   },
+   {
+    "id": "s7",
+    "text": "Devices like this let CIA officers move messages without suspicion."
+   },
+   {
+    "id": "s8",
+    "text": "Source, the CIA museum. Would you check your change? Follow for a new file every day."
+   }
+  ]
+ },
+ "ep8-locker": {
+  "voice": "spy",
+  "lines": [
+   {
+    "id": "s1",
+    "text": "You have 10 minutes to find a missing spy before your own handler does, and the only clue is hidden under a coffee sleeve. What does it say?"
+   },
+   {
+    "id": "s2",
+    "text": "The cup from K is still warm. Vega doesn't drink it. She tears the sleeve off."
+   },
+   {
+    "id": "s3",
+    "text": "Under the sleeve, written in coffee. Locker 8. Central Station."
+   },
+   {
+    "id": "s4",
+    "text": "But here is the problem. K didn't write that. B did."
+   },
+   {
+    "id": "s5",
+    "text": "Before the snipers fired, B slipped out the back, and hid it under his message, where only Vega would look."
+   },
+   {
+    "id": "s6",
+    "text": "So B wasn't taken. She ran. And she left Vega a trail."
+   },
+   {
+    "id": "s7",
+    "text": "Central Station. Vega has 6 minutes left."
+   },
+   {
+    "id": "s8",
+    "text": "Locker 8. The code is on the receipt. 0 8 1 4."
+   },
+   {
+    "id": "s9",
+    "text": "Inside, B's badge, and a file. Every agent K ever sold. That is what K wants."
+   },
+   {
+    "id": "s10",
+    "text": "Then a phone inside the locker starts ringing."
+   },
+   {
+    "id": "s11",
+    "text": "K's voice. Thank you, Vega. You found it for me. Every exit turns red."
+   },
+   {
+    "id": "s12",
+    "text": "Where is B, and who told K about locker 8? Comment your theory, and follow so you don't miss part 9."
+   }
+  ]
+ },
+ "fact-012-fakemovie": {
+  "voice": "spy",
+  "lines": [
+   {
+    "id": "s1",
+    "text": "You get 1 shot to fly 6 hidden Americans out of Tehran, but your only cover is a movie that never existed. How?"
+   },
+   {
+    "id": "s2",
+    "text": "1979. Militants seize the US Embassy in Tehran."
+   },
+   {
+    "id": "s3",
+    "text": "But 6 diplomats escape, and hide with Canadian Embassy officers."
+   },
+   {
+    "id": "s4",
+    "text": "The CIA's cover story? A fake Hollywood movie."
+   },
+   {
+    "id": "s5",
+    "text": "A fake studio. A fake sci-fi film called Argo. It even ran ads."
+   },
+   {
+    "id": "s6",
+    "text": "Canada gave them passports. The CIA sent disguises."
+   },
+   {
+    "id": "s7",
+    "text": "Early morning, 1980. The fake film crew walks through the airport, and flies to Zurich."
+   },
+   {
+    "id": "s8",
+    "text": "The CIA kept it secret until 1997. Source, the CIA museum."
+   }
+  ]
+ },
+ "fact-011-pipe": {
+  "voice": "spy",
+  "lines": [
+   {
+    "id": "s1",
+    "text": "You'd never look twice at this pipe. But one bite, and you'd hear a secret CIA radio message, with zero speakers. How?"
+   },
+   {
+    "id": "s2",
+    "text": "To everyone around you, it's just a man with a pipe."
+   },
+   {
+    "id": "s3",
+    "text": "But this pipe was modified. Hidden inside, a subminiature radio receiver."
+   },
+   {
+    "id": "s4",
+    "text": "So how do you hear a radio with no speaker?"
+   },
+   {
+    "id": "s5",
+    "text": "You bite down. The sound travels by bone conduction, from your jaw to your ear canal."
+   },
+   {
+    "id": "s6",
+    "text": "So you could listen to the signal, and nobody around you would notice."
+   },
+   {
+    "id": "s7",
+    "text": "Source, the CIA museum. Would you notice? Follow for a new file every day."
+   }
+  ]
+ },
+ "fact-013-greatseal": {
+  "voice": "spy",
+  "lines": [
+   {
+    "id": "s1",
+    "text": "You'd never suspect this gift from school children. But for 6 years it secretly listened to the US ambassador. How?"
+   },
+   {
+    "id": "s2",
+    "text": "In 1945, Soviet school children gave the US ambassador a carving of the Great Seal."
+   },
+   {
+    "id": "s3",
+    "text": "It hung in his office in Moscow until 1952, when the State Department found out it was bugged."
+   },
+   {
+    "id": "s4",
+    "text": "But the bug isn't the strange part. It was passive, and only switched on when the Soviets wanted."
+   },
+   {
+    "id": "s5",
+    "text": "From a van outside, they beamed radio waves into the office, and read the tiny movements of the hidden microphone."
+   },
+   {
+    "id": "s6",
+    "text": "Radio waves off? The bug was virtually impossible to detect."
+   },
+   {
+    "id": "s7",
+    "text": "Source, the NSA's National Cryptologic Museum. Would you have spotted it?"
+   }
+  ]
+ },
+ "ep9-platform8": {
+  "voice": "spy",
+  "lines": [
+   {
+    "id": "s1",
+    "text": "You have 30 seconds, 4 snipers on you, and the only file that can expose your handler. One wrong door and you die. Which way do you run?"
+   },
+   {
+    "id": "s2",
+    "text": "Vega doesn't run for a door. She pulls the fire alarm."
+   },
+   {
+    "id": "s3",
+    "text": "Sprinklers. Hundreds of commuters flood the hall. The red dots lose her in the crowd."
+   },
+   {
+    "id": "s4",
+    "text": "But the alarm wasn't the escape. It was a signal."
+   },
+   {
+    "id": "s5",
+    "text": "Platform 8. A train door opens early. Someone is holding it."
+   },
+   {
+    "id": "s6",
+    "text": "It's B. She pulls Vega in. The doors slam shut."
+   },
+   {
+    "id": "s7",
+    "text": "The snipers reach the platform. Too late."
+   },
+   {
+    "id": "s8",
+    "text": "Vega holds up B's badge from the locker, and turns it over."
+   },
+   {
+    "id": "s9",
+    "text": "Recruited by K. B was his agent first. She turned when she read the ledger."
+   },
+   {
+    "id": "s10",
+    "text": "Vega opens it. Name after name. Every one stamped sold."
+   },
+   {
+    "id": "s11",
+    "text": "The last page has her own name. Vega. Sold. Payment due tonight."
+   },
+   {
+    "id": "s12",
+    "text": "So who bought Vega? Comment your theory, and follow so you don't miss part 10."
+   }
+  ]
+ },
+ "fact-014-matchbox": {
+  "voice": "spy",
+  "lines": [
+   {
+    "id": "s1",
+    "text": "You'd never look twice at this 6 centimeter matchbox. But behind enemy lines in World War 2, it was a secret spy camera. How?"
+   },
+   {
+    "id": "s2",
+    "text": "Kodak built it for the OSS, America's first intelligence agency, in the shape of a matchbox."
+   },
+   {
+    "id": "s3",
+    "text": "And its disguise could change. Just add a matchbox label from the country where it would be used."
+   },
+   {
+    "id": "s4",
+    "text": "But how do you work a camera you can't even look at?"
+   },
+   {
+    "id": "s5",
+    "text": "By feel. Few settings, rugged controls, and 16 millimeter film."
+   },
+   {
+    "id": "s6",
+    "text": "Resistance fighters carried it behind the lines, to photograph targets and for propaganda."
+   },
+   {
+    "id": "s7",
+    "text": "Source, the CIA museum. Would you spot it? Follow for a new file every day."
+   }
+  ]
+ },
+ "fact-016-enigma": {
+  "voice": "spy",
+  "lines": [
+   {
+    "id": "s1",
+    "text": "You'd never crack this machine. The Germans believed nobody could. But in 1932, 3 Polish mathematicians did. How?"
+   },
+   {
+    "id": "s2",
+    "text": "The machine was Enigma, the German cipher machine."
+   },
+   {
+    "id": "s3",
+    "text": "In December 1932, three Polish mathematicians went to work."
+   },
+   {
+    "id": "s4",
+    "text": "With math and months of hard work, they cracked its wiring, its stepping and its setup."
+   },
+   {
+    "id": "s5",
+    "text": "But that wasn't enough. Enigma had a new key setup every single day."
+   },
+   {
+    "id": "s6",
+    "text": "So they designed their own machine, the Bomba, to find each day's key fast."
+   },
+   {
+    "id": "s7",
+    "text": "Because of their work, the Allies read Enigma messages through much of World War Two."
+   },
+   {
+    "id": "s8",
+    "text": "Source, the NSA's National Cryptologic Museum. Would you have cracked it?"
+   }
+  ]
+ },
+ "fact-015-limpinglady": {
+  "voice": "spy",
+  "lines": [
+   {
+    "id": "s1",
+    "text": "You'd never suspect this woman with 1 artificial leg. But the Gestapo desperately wanted her caught. Why?"
+   },
+   {
+    "id": "s2",
+    "text": "Virginia Hall lost a leg in a hunting accident, and the foreign service rejected her."
+   },
+   {
+    "id": "s3",
+    "text": "So in World War Two, she went into France, undercover as a journalist."
+   },
+   {
+    "id": "s4",
+    "text": "She built spy networks and helped downed pilots escape, until she was one of France's most wanted."
+   },
+   {
+    "id": "s5",
+    "text": "She hiked over the Pyrenees into Spain. But she didn't stay safe."
+   },
+   {
+    "id": "s6",
+    "text": "She went back in, disguised as an old woman."
+   },
+   {
+    "id": "s7",
+    "text": "1,500 resistance fighters fought under her. Her reward? The Distinguished Service Cross."
+   },
+   {
+    "id": "s8",
+    "text": "Her artificial leg's name? Cuthbert. Source, the CIA."
+   }
+  ]
+ },
+ "fact-017-microdot": {
+  "voice": "spy",
+  "lines": [
+   {
+    "id": "s1",
+    "text": "You'd never notice this tiny dot in a letter. But 1 dot could hide a whole page of Cold War secrets. How?"
+   },
+   {
+    "id": "s2",
+    "text": "In the Cold War, secretly passing documents became very difficult."
+   },
+   {
+    "id": "s3",
+    "text": "So agents used this tiny camera, less than 3 centimeters across."
+   },
+   {
+    "id": "s4",
+    "text": "It photographed a whole page and shrank it onto one tiny piece of film."
+   },
+   {
+    "id": "s5",
+    "text": "But the camera wasn't the clever part. The hiding place was."
+   },
+   {
+    "id": "s6",
+    "text": "The film was as small as a period. It could sit right inside the text of a letter."
+   },
+   {
+    "id": "s7",
+    "text": "Or hide in a ring, a hollow coin, or another mailed item. To read it, you needed a special viewer."
+   },
+   {
+    "id": "s8",
+    "text": "Source, the CIA museum. Would you check every dot? Follow for a new file every day."
+   }
+  ]
+ },
+ "ep10-whitecup": {
+  "voice": "spy",
+  "lines": [
+   {
+    "id": "s1",
+    "text": "You have 60 seconds before the buyer collects you, and the only clue is a white coffee cup on your seat. Who left it?"
+   },
+   {
+    "id": "s2",
+    "text": "The night train. Vega and B, one carriage, nobody else. Then the cup appears."
+   },
+   {
+    "id": "s3",
+    "text": "White. Not Café Noir. A café Vega has never seen. Café Blanc."
+   },
+   {
+    "id": "s4",
+    "text": "B goes pale. But the cup wasn't left for Vega. It was left for B."
+   },
+   {
+    "id": "s5",
+    "text": "Under the sleeve: B. Bring her. Midnight."
+   },
+   {
+    "id": "s6",
+    "text": "Vega steps back. B shakes her head. I never answered them."
+   },
+   {
+    "id": "s7",
+    "text": "Vega opens the ledger to her own page. Next to sold, one letter. W."
+   },
+   {
+    "id": "s8",
+    "text": "W runs Café Blanc. W trained B. And W trained K."
+   },
+   {
+    "id": "s9",
+    "text": "The lights flicker. The carriage door slides open."
+   },
+   {
+    "id": "s10",
+    "text": "The conductor. Smiling. His ticket punch leaves a tiny W."
+   },
+   {
+    "id": "s11",
+    "text": "The clock hits midnight. Tickets, please, Agent Vega."
+   },
+   {
+    "id": "s12",
+    "text": "So who is W? Comment your theory, and follow so you don't miss part 11."
+   }
+  ]
+ },
+ "fact-018-venona": {
+  "voice": "spy",
+  "lines": [
+   {
+    "id": "s1",
+    "text": "You'd never guess what was hiding in these 3,000 Soviet messages. The US secretly cracked them, and found spies after the atomic bomb. How?"
+   },
+   {
+    "id": "s2",
+    "text": "In 1943, US Army code breakers started a secret program: VENONA."
+   },
+   {
+    "id": "s3",
+    "text": "The mission: read Soviet diplomatic messages."
+   },
+   {
+    "id": "s4",
+    "text": "But the messages weren't just diplomacy. They included spying."
+   },
+   {
+    "id": "s5",
+    "text": "It took almost two years to break the KGB's encryption."
+   },
+   {
+    "id": "s6",
+    "text": "It exposed Soviet plans, and treason inside the US government."
+   },
+   {
+    "id": "s7",
+    "text": "In 1995, the first release showed 49 messages on Soviet efforts to get atomic bomb research."
+   },
+   {
+    "id": "s8",
+    "text": "Source, nsa.gov. Would you have kept reading?"
+   }
+  ]
+ }
 }

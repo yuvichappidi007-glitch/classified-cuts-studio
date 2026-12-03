@@ -290,7 +290,7 @@ const S5: React.FC<SceneProps> = () => {
 
 const S6: React.FC<SceneProps> = () => {
   const f = useCurrentFrame();
-  const x = tween(f, [0.2, 3.4], [-60, 420]);
+  const x = tween(f, [0.1, 3.0], [110, 470]);
   return (
     <>
       <FileScene {...H}>
