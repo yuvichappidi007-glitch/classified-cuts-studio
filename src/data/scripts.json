@@ -1455,5 +1455,71 @@
     "text": "Source, nsa.gov. Would you have kept reading?"
    }
   ]
+ },
+ "fact-020-berlintunnel": {
+  "voice": "spy",
+  "lines": [
+   {
+    "id": "s1",
+    "text": "You dig 1,476 feet under the Iron Curtain to tap Soviet phones. One mistake and you lose everything. But the enemy knew from day one. Why?"
+   },
+   {
+    "id": "s2",
+    "text": "Soviet military phone lines ran under Berlin. So the CIA and MI6 dug."
+   },
+   {
+    "id": "s3",
+    "text": "One year, 3,100 tons of soil. May 1955: the taps go live."
+   },
+   {
+    "id": "s4",
+    "text": "But a KGB mole inside MI6 had warned the Soviets."
+   },
+   {
+    "id": "s5",
+    "text": "So they let it run, then staged a discovery in 1956."
+   },
+   {
+    "id": "s6",
+    "text": "It backfired. The intel was real: 443,000 conversations transcribed."
+   },
+   {
+    "id": "s7",
+    "text": "Source, the CIA's own website. Would you have dug it?"
+   }
+  ]
+ },
+ "fact-019-compact": {
+  "voice": "spy",
+  "lines": [
+   {
+    "id": "s1",
+    "text": "You'd never suspect this 6 centimeter makeup mirror. But tilt it 1 way, and a secret CIA code appears. How?"
+   },
+   {
+    "id": "s2",
+    "text": "CIA officers use many secret ways to send and receive coded messages."
+   },
+   {
+    "id": "s3",
+    "text": "A code is a system where groups of symbols stand for words. For brevity, or for security."
+   },
+   {
+    "id": "s4",
+    "text": "But this code wasn't hidden in the case. It was hidden in the mirror itself."
+   },
+   {
+    "id": "s5",
+    "text": "At a normal angle, it's just a makeup compact."
+   },
+   {
+    "id": "s6",
+    "text": "Tilt the mirror to exactly the right angle, and the code is revealed."
+   },
+   {
+    "id": "s7",
+    "text": "Source, the CIA museum. Would you check your mirror? Follow for a new file every day."
+   }
+  ]
  }
 }
